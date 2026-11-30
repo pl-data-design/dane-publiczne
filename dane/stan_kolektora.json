@@ -1,5 +1,5 @@
 {
- "ostatnie_uruchomienie": "2026-11-14",
+ "ostatnie_uruchomienie": "2026-11-30",
  "procesy_widziane": {
   "258": "2026-10-14",
   "2775": "2026-10-14",
@@ -189,11 +189,39 @@
   "3335": "2026-11-14",
   "3353": "2026-11-14",
   "3354": "2026-11-14",
-  "3355": "2026-11-14"
+  "3355": "2026-11-14",
+  "2825": "2026-11-30",
+  "3356": "2026-11-30",
+  "18208-z": "2026-11-30",
+  "3362": "2026-11-30",
+  "3363": "2026-11-30",
+  "3364": "2026-11-30",
+  "3365": "2026-11-30",
+  "3366": "2026-11-30",
+  "3367": "2026-11-30",
+  "3368": "2026-11-30",
+  "3369": "2026-11-30",
+  "3371": "2026-11-30",
+  "3372": "2026-11-30",
+  "2704": "2026-11-30",
+  "2705": "2026-11-30",
+  "2080": "2026-11-30",
+  "2081": "2026-11-30",
+  "18216-z": "2026-11-30",
+  "3385": "2026-11-30",
+  "3386": "2026-11-30",
+  "3388": "2026-11-30",
+  "3394": "2026-11-30",
+  "3395": "2026-11-30",
+  "3397": "2026-11-30",
+  "3398": "2026-11-30",
+  "3399": "2026-11-30",
+  "3400": "2026-11-30",
+  "3407": "2026-11-30"
  },
  "regiony": {
   "dolnośląskie": {
-   "sha": "a6967ace9b7818710e7f8328b800c345215a71509c4365745e5d447bda1ade3a",
+   "sha": "6a8fa249ed779357b3b9a5b1c3619f4a2ba36639629afec9c0fdfe516e73d3d5",
    "pliki": [
     {
      "url": "https://funduszeuedolnoslaskie.pl/sites/default/files/2026/10/3679/Harmonogram%20naborow%20FEDS_ZWD%20-%20z%20dnia%2026%20pazdziernika%202026.xlsx",
@@ -202,20 +230,20 @@
    ]
   },
   "kujawsko-pomorskie": {
-   "sha": "869699239478e66a3a135151f1cfd0f4a88799ffdc47ca66d20f5aef69da75e9",
+   "sha": "6bcfffb0e0804232740f762d2aa95f75d685c335de46e1ed5177060b5acd9e17",
    "pliki": [
+    {
+     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-16.11.2026.xlsx",
+     "sha": "bd26d7d78c010f6a9fbde1707e96c7690e0484f0b0a53a30bf049133e4eb3625"
+    },
     {
      "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-30.09.2026-r.xlsx",
      "sha": "f0b38777462aeb274e97b54ab49c63cc841c766a9b38bb68e56b8c292473ec62"
-    },
-    {
-     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-16.09.2026r.xlsx",
-     "sha": "9583594063aa5405f99de6b882de680d2b98d309e6e98e4918cef3abbc7c9c31"
     }
    ]
   },
   "lubelskie": {
-   "sha": "da70dbc8725a8e9ea240ac6104d257b44e79f516259bfed5aa28987b65aafaed",
+   "sha": "0a5c22da727e7ea2d7fafb9eb37b1e71b891f3ad98e892b345d645ba9448b909",
    "pliki": [
     {
      "url": "https://funduszeue.lubelskie.pl/assets/files/6999/harmonogram_fel_20_10_2026.xlsm",
@@ -228,11 +256,11 @@
    ]
   },
   "lubuskie": {
-   "sha": "81177ac9acd859ad3aa42b316ccbe5ac370846e26f20711f6e1eb15bffc10f61",
+   "sha": "37768d125542cd03b39849483cabd0e96ad9da0603b56a2873ed4288d04eb356",
    "pliki": []
   },
   "mazowieckie": {
-   "sha": "1f1f475a4b5f244dcff5985487a64e6432afe90c46d2ef4f78cf48fef00dc05e",
+   "sha": "0a27d913a00c60fc9f1c71a1fa7cd166c04fb58b4e2d1299353f95509a30639f",
    "pliki": [
     {
      "url": "https://funduszeuedlamazowsza.eu/wp-content/uploads/2024/04/Harmonogram-Naboru-Wnioskow-FEM-2021-2027-9.xlsx",
@@ -249,20 +277,20 @@
    ]
   },
   "małopolskie": {
-   "sha": "1ac3de10e21db367d36b5172cd4db934d14e9e8886a6f5bada1d0d503631d037",
+   "sha": "bf1c2ae0b9403a42baa9dc37aac3a9adf851dcbb6fab1dea797027c8a1a66e93",
    "pliki": [
     {
-     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026..pdf",
-     "sha": "ba5e6cd66d3610a4987565a20c3db8f525b64b1a328ad03f60d7972c8dd16c84"
+     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026%20ze%20zm.xlsx",
+     "sha": "4a6c9a54901ccc0e83146fe7c089948057711068cc57e6089378447ccb145750"
     },
     {
-     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026..xlsx",
-     "sha": "3246b07c06eb2f019e3f36100b7e013512837f264fcce3d04e05097c12888dc5"
+     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026%20ze%20zm.pdf",
+     "sha": "41db5977f992b767d4d3ff19f86c8c883ee085224d4be4c9e82aca47a6d2ff7f"
     }
    ]
   },
   "opolskie": {
-   "sha": "6e09080c94bd7be740725b4630eedb78f8617f5cf71fc904c382d8e79bf3f80b",
+   "sha": "debfe8a5dbda8d4282f1696c39c78be42a47e8a9e0910fcb613778e3fa37131a",
    "pliki": [
     {
      "url": "https://funduszeue.opolskie.pl/sites/default/files/2026-09/harmonogram-naborow-wnioskow-zwo-28.09.2026.xlsx",
@@ -296,14 +324,14 @@
    ]
   },
   "podlaskie": {
-   "sha": "79e5fcf8ae58b31b18969a9df92e045752bac0e1e9b15d0b38ef2dc71857c928",
+   "sha": "f4da118889b37dc0e76495af628bd8d5d9cad0b72a8165d6f6bfd2e4bbfc11d6",
    "pliki": []
   },
   "pomorskie": {
-   "sha": "93008f9f6732bedd19c348e2149ccf668262242e5e0e55dbc39dc61413c0d8ff",
+   "sha": "1f0876319cca0b33ff018b6e4f58e6a485368c3cf0c640832e1843430e5e4538",
    "pliki": [
     {
-     "url": "https://funduszeuepomorskie.pl/sites/default/files/2026/11/5530/Harmonogram%20naborow%20FEP%202021-2027%20z%2029%20pazdziernika%202026%20r..xlsm",
+     "url": "https://funduszeuepomorskie.pl/sites/default/files/2026/11/5530/Harmonogram%20naborow%20FEP%202021-2027%20z%2029%20pazdziernika%202026%20r._0.xlsm",
      "sha": "217a97dc15a1063c35edeb283c9b6e01dbf9c3c941232e270da8d249bea771eb"
     }
    ]
@@ -322,7 +350,7 @@
    ]
   },
   "zachodniopomorskie": {
-   "sha": "68415584285058a0fe20f7ff11879fc46ab533d7f80f32c98e6dedcdea72e0de",
+   "sha": "e3f38c0d917efa95578e9d7e2f3e1a87aec68d7ab2a3b768505b10b7cf76b92b",
    "pliki": [
     {
      "url": "https://funduszeue.wzp.pl/wp-content/uploads/2026/06/Harmonogram-naborow-wnioskow-FEPZ-24092026-na-strone.xlsm",
@@ -352,7 +380,7 @@
    ]
   },
   "śląskie": {
-   "sha": "f367001ba97dbf7cf14a78b6e599f37492ba8627f4d70f187cfc36f6f6a2ef5d",
+   "sha": "2f25f4b1ce2c8707bbc6cb52cc44a17c8642259671b666c89f07c7168e1e3fbc",
    "pliki": [
     {
      "url": "https://funduszeue.slaskie.pl/documents/20117/1331649/Harmonogram+naborow+wnioskow+o+dofinansowanie+FESL+v.17.2.pdf/9e03962b-05ce-9fae-7192-4de2caf81c5a?t=1790586236946",

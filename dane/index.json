@@ -1,7 +1,7 @@
 {
- "wygenerowano": "2026-11-14T03:37:50+00:00",
- "okno_od": "2026-10-10",
- "okno_do": "2026-11-14",
+ "wygenerowano": "2026-11-30T12:44:59+00:00",
+ "okno_od": "2026-10-26",
+ "okno_do": "2026-11-30",
  "kadencja_sejmu": 10,
  "pliki": {
   "akty": "akty.json",
@@ -9,9 +9,9 @@
   "procesy": "procesy.json"
  },
  "liczby": {
-  "akty": 172,
-  "druki": 174,
-  "procesy": 189
+  "akty": 191,
+  "druki": 160,
+  "procesy": 217
  },
  "regiony": {
   "dolnośląskie": {
@@ -57,7 +57,7 @@
     "https://funduszeue.kujawsko-pomorskie.pl/harmonogram-naborow/"
    ],
    "status": "ok",
-   "zmiana": false,
+   "zmiana": true,
    "strony": [
     {
      "url": "https://funduszeue.kujawsko-pomorskie.pl/harmonogram-naborow/",
@@ -66,32 +66,37 @@
    ],
    "pliki": [
     {
-     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-30.09.2026-r.xlsx",
+     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-16.11.2026.xlsx",
      "opis": "pobierz dokument: xlsx",
+     "data_wg_strony": "2026-11-16",
+     "status": "ok",
+     "sha": "bd26d7d78c010f6a9fbde1707e96c7690e0484f0b0a53a30bf049133e4eb3625",
+     "zmiana": true,
+     "data_wg_tresci": "2026-11-16",
+     "to_harmonogram": true,
+     "tekst": "regiony/kujawsko-pomorskie/plik1.csv"
+    },
+    {
+     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-30.09.2026-r.xlsx",
+     "opis": "Pobierz . xlsx",
      "data_wg_strony": "2026-09-30",
      "status": "ok",
      "sha": "f0b38777462aeb274e97b54ab49c63cc841c766a9b38bb68e56b8c292473ec62",
      "zmiana": false,
      "data_wg_tresci": "2026-09-30",
      "to_harmonogram": true,
-     "tekst": "regiony/kujawsko-pomorskie/plik1.csv"
-    },
-    {
-     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-16.09.2026r.xlsx",
-     "opis": "Pobierz . xlsx",
-     "data_wg_strony": "2026-09-16",
-     "status": "ok",
-     "sha": "9583594063aa5405f99de6b882de680d2b98d309e6e98e4918cef3abbc7c9c31",
-     "zmiana": false,
-     "data_wg_tresci": "2026-09-16",
-     "to_harmonogram": true,
      "tekst": "regiony/kujawsko-pomorskie/plik2.csv"
     }
    ],
    "pliki_kandydaci": [
     {
-     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-30.09.2026-r.xlsx",
+     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-16.11.2026.xlsx",
      "opis": "pobierz dokument: xlsx",
+     "data": "2026-11-16"
+    },
+    {
+     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2026/09/Harmonogram-FEdKP-2021-2027-30.09.2026-r.xlsx",
+     "opis": "Pobierz . xlsx",
      "data": "2026-09-30"
     },
     {
@@ -143,11 +148,6 @@
      "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2025/12/Harmonogram_FEdKP_2023-2027_2025_12_29.xlsx",
      "opis": "Pobierz . xlsx",
      "data": "2026-02-03"
-    },
-    {
-     "url": "https://funduszeue.kujawsko-pomorskie.pl/wp-content/uploads/2025/09/Harmonogram_FEdKP_2023-2027_2025_10_27.xlsx",
-     "opis": "Pobierz . xlsx",
-     "data": "2025-12-30"
     }
    ]
   },
@@ -289,7 +289,7 @@
      "data_wg_strony": null,
      "status": "ok",
      "sha": "adb56b9c1e4ff287b83e2657d957db87f10018d3be70c6d627b882885b6770e7",
-     "zmiana": true,
+     "zmiana": false,
      "data_wg_tresci": "2026-11-03",
      "to_harmonogram": true,
      "tekst": "regiony/mazowieckie/plik1.csv"
@@ -394,36 +394,36 @@
    ],
    "pliki": [
     {
-     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026..pdf",
+     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026%20ze%20zm.xlsx",
+     "opis": "xlsx 694.63 KB",
+     "data_wg_strony": "2026-11-10",
+     "status": "ok",
+     "sha": "4a6c9a54901ccc0e83146fe7c089948057711068cc57e6089378447ccb145750",
+     "zmiana": true,
+     "data_wg_tresci": "2026-11-17",
+     "to_harmonogram": true,
+     "tekst": "regiony/malopolskie/plik1.csv"
+    },
+    {
+     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026%20ze%20zm.pdf",
      "opis": "Harmonogram naboru wniosków",
      "data_wg_strony": "2026-11-10",
      "status": "ok",
-     "sha": "ba5e6cd66d3610a4987565a20c3db8f525b64b1a328ad03f60d7972c8dd16c84",
+     "sha": "41db5977f992b767d4d3ff19f86c8c883ee085224d4be4c9e82aca47a6d2ff7f",
      "zmiana": true,
      "data_wg_tresci": "2026-11-10",
      "to_harmonogram": true,
-     "tekst": "regiony/malopolskie/plik1.txt"
-    },
-    {
-     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026..xlsx",
-     "opis": "xlsx 694.62 KB",
-     "data_wg_strony": "2026-11-10",
-     "status": "ok",
-     "sha": "3246b07c06eb2f019e3f36100b7e013512837f264fcce3d04e05097c12888dc5",
-     "zmiana": true,
-     "data_wg_tresci": "2026-11-10",
-     "to_harmonogram": true,
-     "tekst": "regiony/malopolskie/plik2.csv"
+     "tekst": "regiony/malopolskie/plik2.txt"
     }
    ],
    "pliki_kandydaci": [
     {
-     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026..xlsx",
-     "opis": "xlsx 694.62 KB",
+     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026%20ze%20zm.xlsx",
+     "opis": "xlsx 694.63 KB",
      "data": "2026-11-10"
     },
     {
-     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026..pdf",
+     "url": "https://www.fundusze.malopolska.pl/sites/default/files/2026/11/1862/zal.%20do%20uchwaly%20nr%202471_26%20z%20dn.10.11.2026%20ze%20zm.pdf",
      "opis": "Harmonogram naboru wniosków",
      "data": "2026-11-10"
     }
@@ -448,7 +448,7 @@
      "data_wg_strony": "2026-09-28",
      "status": "ok",
      "sha": "8c851ac79d8c7c375cbb0bac4537566f79a25e7dbac35cd268128e0b5b6a9331",
-     "zmiana": true,
+     "zmiana": false,
      "data_wg_tresci": "2026-09-28",
      "to_harmonogram": true,
      "tekst": "regiony/opolskie/plik1.csv"
@@ -459,7 +459,7 @@
      "data_wg_strony": "2026-06-30",
      "status": "ok",
      "sha": "51e86e5361297a2a6d4828535c988798db9a03918e59f9fa6d3fd35f2032037b",
-     "zmiana": true,
+     "zmiana": false,
      "data_wg_tresci": "2026-06-30",
      "to_harmonogram": true,
      "tekst": "regiony/opolskie/plik2.csv"
@@ -470,7 +470,7 @@
      "data_wg_strony": "2025-06-24",
      "status": "ok",
      "sha": "79b6b9d4d247b8163d96b016852800fa019d8c364616aa46071bc713e9e307d8",
-     "zmiana": true,
+     "zmiana": false,
      "data_wg_tresci": "2025-06-24",
      "to_harmonogram": true,
      "tekst": "regiony/opolskie/plik3.csv"
@@ -683,8 +683,8 @@
    ],
    "pliki": [
     {
-     "url": "https://funduszeuepomorskie.pl/sites/default/files/2026/11/5530/Harmonogram%20naborow%20FEP%202021-2027%20z%2029%20pazdziernika%202026%20r..xlsm",
-     "opis": "Harmonogram naborów FEP 2021-2027 z 29 październik 2026 r. (wersja obowiązująca)",
+     "url": "https://funduszeuepomorskie.pl/sites/default/files/2026/11/5530/Harmonogram%20naborow%20FEP%202021-2027%20z%2029%20pazdziernika%202026%20r._0.xlsm",
+     "opis": "Harmonogram naborów FEP 2021-2027 z 29 października 2026 r. (wersja obowiązująca)",
      "data_wg_strony": "2026-10-29",
      "status": "ok",
      "sha": "217a97dc15a1063c35edeb283c9b6e01dbf9c3c941232e270da8d249bea771eb",
@@ -696,8 +696,8 @@
    ],
    "pliki_kandydaci": [
     {
-     "url": "https://funduszeuepomorskie.pl/sites/default/files/2026/11/5530/Harmonogram%20naborow%20FEP%202021-2027%20z%2029%20pazdziernika%202026%20r..xlsm",
-     "opis": "Harmonogram naborów FEP 2021-2027 z 29 październik 2026 r. (wersja obowiązująca)",
+     "url": "https://funduszeuepomorskie.pl/sites/default/files/2026/11/5530/Harmonogram%20naborow%20FEP%202021-2027%20z%2029%20pazdziernika%202026%20r._0.xlsm",
+     "opis": "Harmonogram naborów FEP 2021-2027 z 29 października 2026 r. (wersja obowiązująca)",
      "data": "2026-10-29"
     }
    ]
@@ -722,7 +722,7 @@
     "https://funduszeue.wielkopolskie.pl/nabory/harmonogram-naborow"
    ],
    "status": "ok",
-   "zmiana": true,
+   "zmiana": false,
    "strony": [
     {
      "url": "https://funduszeue.wielkopolskie.pl/nabory/harmonogram-naborow",
@@ -736,7 +736,7 @@
      "data_wg_strony": "2026-11-13",
      "status": "ok",
      "sha": "9d821047624c5bd82f3744de18ba52d87385858dca201bf5d29977a3a5a80ac9",
-     "zmiana": true,
+     "zmiana": false,
      "data_wg_tresci": "2026-11-13",
      "to_harmonogram": true,
      "tekst": "regiony/wielkopolskie/plik1.txt"
@@ -755,7 +755,7 @@
     "https://funduszeue.wzp.pl/dokumenty-list/harmonogram-naboru-wnioskow-programu-fundusze-europejskie-dla-pomorza-zachodniego-2021-2027/"
    ],
    "status": "ok",
-   "zmiana": false,
+   "zmiana": true,
    "strony": [
     {
      "url": "https://funduszeue.wzp.pl/dokumenty-list/harmonogram-naboru-wnioskow-programu-fundusze-europejskie-dla-pomorza-zachodniego-2021-2027/",
@@ -964,7 +964,7 @@
     "https://funduszeue.slaskie.pl/harmonogram-naborow"
    ],
    "status": "ok",
-   "zmiana": false,
+   "zmiana": true,
    "strony": [
     {
      "url": "https://funduszeue.slaskie.pl/harmonogram-naborow",
@@ -1018,8 +1018,6 @@
    "pliki": []
   }
  },
- "bledy": [
-  "Kadencja Sejmu: https://api.sejm.gov.pl/sejm/term -> TimeoutError: The read operation timed out (przyjęto 10)"
- ],
+ "bledy": [],
  "uwaga": "Dane z oficjalnego API Sejmu (ELI) i stron programów regionalnych. Strony blokujące roboty (robots.txt) są pomijane."
 }

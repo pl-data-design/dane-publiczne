@@ -1,5 +1,1125 @@
 [
  {
+  "numer": "2825",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Prawo wodne, ustawy o gospodarce nieruchomościami oraz ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi",
+  "opis": "projekt dotyczy wprowadzenia mechanizmu pozwalającego przekazywać do zasobu nieruchomości Skarbu Państwa nieruchomości, które stały się zbędne dla działalności Wód Polskich",
+  "przekazano_do_sejmu": "2026-07-06",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-09-01",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-07-06",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Opinia organizacji samorządowej",
+    "data": "2026-07-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-09-01",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-09-01",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-09-01",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2825"
+ },
+ {
+  "numer": "3356",
+  "tytul": "Przedstawiony przez Prezydium Sejmu projekt uchwały w sprawie zmiany Regulaminu Sejmu Rzeczypospolitej Polskiej",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-17",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3356"
+ },
+ {
+  "numer": "18208-z",
+  "tytul": "Wniosek oskarżyciela prywatnego Jacka Murańskiego, reprezentowanego przez radcę prawnego Katarzynę Ludwichowską, z dnia 2 września 2025 r. o wyrażenie zgody przez Sejm na pociągnięcie do odpowiedzialności karnej posła Sebastiana Kalety",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-09-02",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Projekt wpłynął do Sejmu",
+   "data": null,
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-09-25",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-09-25",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=18208-z"
+ },
+ {
+  "numer": "3362",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy o systemach homologacji pojazdów oraz ich wyposażenia oraz ustawy - Prawo o ruchu drogowym",
+  "opis": "projekt dotyczy uregulowania zasad udostępniania wystawionych w postaci elektronicznej świadectw zgodności (eCoC) wydawanych dla nowych pojazdów objętych unijnymi świadectwami homologacji typu pojazdu, w tym wydanymi przez Dyrektora Transportowego Dozoru Technicznego na potrzeby ich rejestracji, zgodnie z przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/858 z dnia 30 maja 2018 r. w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentó",
+  "przekazano_do_sejmu": "2026-11-12",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-19",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-12",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3362"
+ },
+ {
+  "numer": "3363",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy - Kodeks karny oraz ustawy - Kodeks wykroczeń",
+  "opis": "projekt dotyczy dokonania zmian w zakresie katalogu znamion przestępstwa czynnej napaści na funkcjonariusza publicznego oraz wprowadzenie do art. 264 k.k. trzech nowych typów kwalifikowanych przestępstwa organizowania innym osobom nielegalnego przekraczania granicy Rzeczypospolitej Polskiej, a także podwyższenie dolnej granicy ustawowego zagrożenia karą grzywny za tzw. zwykłe nielegalne przekroczenie granicy Rzeczypospolitej Polskiej, które stanowi wykroczenie przewidziane w art. 49a § 1 k.w.",
+  "przekazano_do_sejmu": "2026-11-12",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-12",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3363"
+ },
+ {
+  "numer": "3364",
+  "tytul": "Poselski projekt ustawy zmieniający ustawę o zmianie ustawy o Krajowym Rejestrze Karnym oraz niektórych innych ustaw",
+  "opis": "projekt dotyczy zapewnienia ciągłości obowiązywania przepisów wykonawczych, wydanych na podstawie art. 21 ustawy z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym, do czasu uruchomienia systemu ECRIS-TCN",
+  "przekazano_do_sejmu": "2026-10-23",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Projekt wpłynął do Sejmu",
+   "data": "2026-10-23",
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-10-23",
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3364"
+ },
+ {
+  "numer": "3365",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks karny",
+  "opis": "projekt dotyczy ustanowienia kwalifikowanego typu przestępstwa określanego jako ?zabójstwo drogowe?, które ma dotyczyć kierowców powodujących śmierć innej osoby w wyniku rażącego przekroczenia prędkości (o co najmniej 100 km/h) lub rażącego naruszenia innych zasad bezpieczeństwa w ruchu lądowym. Sprawca podlegałby karze pozbawienia wolności w wymiarze od 8 do 25 lat",
+  "przekazano_do_sejmu": "2026-10-22",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Projekt wpłynął do Sejmu",
+   "data": "2026-10-22",
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-10-22",
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3365"
+ },
+ {
+  "numer": "3366",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Prawo o prokuraturze",
+  "opis": "projekt dotyczy rozdzielenia urzędu Ministra Sprawiedliwości i urzędu Prokuratora Generalnego, a także zmiana sposobu wybierania i odwoływania Prokuratora Generalnego",
+  "przekazano_do_sejmu": "2026-10-23",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Projekt wpłynął do Sejmu",
+   "data": "2026-10-23",
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-10-23",
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3366"
+ },
+ {
+  "numer": "3367",
+  "tytul": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego",
+  "opis": "projekt dotyczy uregulowania zasad podlegania ubezpieczeniom społecznym oraz udziału środków publicznych w finansowaniu składek na ubezpieczenia społeczne opłacanych za duchownych poprzez odejście od finansowania tych składek z Funduszu Kościelnego",
+  "przekazano_do_sejmu": "2026-10-29",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Projekt wpłynął do Sejmu",
+   "data": "2026-10-29",
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-10-29",
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3367"
+ },
+ {
+  "numer": "3368",
+  "tytul": "Poselski projekt uchwały w sprawie ustanowienia dnia 7 maja Ogólnopolskim Dniem Zdrowia Prokreacyjnego",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-09",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-09",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3368"
+ },
+ {
+  "numer": "3369",
+  "tytul": "Sprawozdanie Rady Ministrów z realizacji ustawy o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka -\"Aktywny rodzic\" za okres od 01.10.2024 do 31.12.2025 r.",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-05",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-05",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3369"
+ },
+ {
+  "numer": "3371",
+  "tytul": "Rządowy projekt ustawy o udziale Rzeczypospolitej Polskiej w europejskim systemie informacji o podróży oraz zezwoleń na podróż (ETIAS)",
+  "opis": "projekt dotyczy określenia zasad udziału Polski w europejskim systemie zezwoleń na podróż ETIAS, w celu umożliwienia służbom kontroli przed przyjazdem, czy podróż osób spoza UE, które nie potrzebują wizy, nie wiąże się z zagrożeniem dla bezpieczeństwa, nielegalną migracją lub ryzykiem epidemicznym. Nowe przepisy zakładają także utworzenie Krajowego Rejestru Cudzoziemców.",
+  "przekazano_do_sejmu": "2026-11-13",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3371"
+ },
+ {
+  "numer": "3372",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy - Prawo probiercze oraz ustawy - Prawo o miarach",
+  "opis": "projekt dotyczy skuteczniejszej kontroli handlu wyrobami z metali szlachetnych, takich jak złoto, srebro czy platyna, w szczególności prowadzonego przez internet",
+  "przekazano_do_sejmu": "2026-11-13",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3372"
+ },
+ {
+  "numer": "2704",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks wyborczy",
+  "opis": "projekt dotyczy usprawnienia procesu dokonywania zmian liczby posłów wybieranych w każdym okręgu wyborczym i tym samym zapewnienia każdorazowego dostosowania owej liczby do aktualnej - na moment danych wyborów parlamentarnych - struktury ludności w Polsce",
+  "przekazano_do_sejmu": "2026-05-29",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-05-29",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-07-03",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-07-03",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-06",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2704"
+ },
+ {
+  "numer": "2705",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks wyborczy oraz ustawy o zmianie ustawy - Kodeks wyborczy",
+  "opis": "projekt dotyczy zmiany zasad zgłaszania kandydatów do terytorialnych i obwodowych komisji wyborczych, a także dostosowania przepisów Kodeksu wyborczego do aktualnego podziału administracyjnego kraju",
+  "przekazano_do_sejmu": "2026-05-27",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-17",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-05-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-07-03",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-07-03",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-06",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2705"
+ },
+ {
+  "numer": "2080",
+  "tytul": "Senacki projekt ustawy o zmianie ustawy - Kodeks wyborczy oraz ustawy o zmianie niektórych ustaw w celu zwiększenia udziału obywateli w procesie wybierania, funkcjonowania i kontrolowania niektórych organów publicznych",
+  "opis": "projekt dotyczy zniesienia ograniczenia biernego prawa wyborczego w wyborach na wójta (burmistrza, prezydenta miasta), polegającego na obwarowaniu możliwości realizacji tego prawa limitem dwukrotnego wyboru na ten urząd w danej gminie (zasada ,,dwukadencyjności\"), wyrażonego w art. 11 § 4 z dnia 5 stycznia 2011 r. - Kodeks wyborczy",
+  "przekazano_do_sejmu": "2025-11-28",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-18",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2025-11-28",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Opinia organizacji samorządowej",
+    "data": "2025-12-05",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-02",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-02",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-05",
+    "poziom": 0,
+    "decyzja": "niedokończone I czytanie"
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2080"
+ },
+ {
+  "numer": "2081",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks karny",
+  "opis": "projekt dotyczy wprowadzenia zaostrzenia odpowiedzialności karnej za przestępstwa określone w art. 269 § 3-4 (przemyt ludzi) w przypadku sprawców, którzy popełnili je w celu osiągnięcia korzyści majątkowej",
+  "przekazano_do_sejmu": "2025-09-15",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-18",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2025-09-15",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2025-12-16",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2025-12-16",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Wpłynęło stanowisko rządu",
+    "data": "2026-05-06",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-06-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-06-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2081"
+ },
+ {
+  "numer": "18216-z",
+  "tytul": "Wniosek oskarżyciela prywatnego Jacka Walczaka, reprezentowanego przez adwokata Macieja Riemera, z dnia 30 lipca 2026 r. o wyrażenie zgody przez Sejm na pociągnięcie do odpowiedzialności karnej posła Pawła Rychlika",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-07-30",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Projekt wpłynął do Sejmu",
+   "data": null,
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-08-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-08-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie w komisjach",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=18216-z"
+ },
+ {
+  "numer": "3385",
+  "tytul": "Rządowy projekt ustawy o szczególnej ochronie niektórych odbiorców paliw gazowych w 2027 r. w związku z sytuacją na rynku gazu oraz o zmianie niektórych ustaw",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-17",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-19",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3385"
+ },
+ {
+  "numer": "3386",
+  "tytul": "Przedstawiony przez Prezydium Sejmu wniosek w sprawie wyboru nowego składu osobowego Komisji do Spraw Unii Europejskiej",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-19",
+  "uchwalona": true,
+  "ostatni_etap": {
+   "etap": "Rozpatrywanie na forum Sejmu",
+   "data": null,
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3386"
+ },
+ {
+  "numer": "3388",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz niektórych innych ustaw",
+  "opis": "projekt dotyczy uporządkowania zasad tworzenia i utrzymywania zapasów obowiązkowych ropy naftowej i paliw. Zmiany mają zwiększyć bezpieczeństwo paliwowe państwa, zapewnić uczciwą konkurencję między przedsiębiorcami oraz ograniczyć możliwość unikania obowiązków związanych z utrzymywaniem zapasów. Szerszą rolę w systemie otrzyma Rządowa Agencja Rezerw Strategicznych (RARS), która zyska większą elastyczność w zarządzaniu zapasami.",
+  "przekazano_do_sejmu": "2026-11-17",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-18",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3388"
+ },
+ {
+  "numer": "3394",
+  "tytul": "Przedstawiony przez Prezydium Sejmu wniosek w sprawie zmian w składach osobowych komisji sejmowych",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-19",
+  "uchwalona": true,
+  "ostatni_etap": {
+   "etap": "Rozpatrywanie na forum Sejmu",
+   "data": null,
+   "poziom": 0,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3394"
+ },
+ {
+  "numer": "3395",
+  "tytul": "Komisyjny projekt uchwały w sprawie udziału Rzeczypospolitej Polskiej w pracach Unii Europejskiej w okresie styczeń-czerwiec 2026 r. (przewodnictwo Cypru w Radzie Unii Europejskiej)",
+  "opis": "",
+  "przekazano_do_sejmu": "2026-11-17",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-18",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3395"
+ },
+ {
+  "numer": "3397",
+  "tytul": "Rządowy projekt ustawy o zmianie niektórych ustaw w celu ułatwienia rejestracji statków pod polską banderą",
+  "opis": "projekt dotyczy zwiększenia atrakcyjności rejestracji statków pod polską banderą i zachęcenia armatorów do prowadzenia działalności gospodarczej w Polsce. Powstanie jeden, cyfrowy rejestr okrętowy prowadzony przez urząd morski. Uproszczone zostaną procedury rejestracji, a dokumenty będzie można składać elektronicznie i w języku angielskim. Zmiany obejmą także usprawnienia dotyczące instytucji hipoteki morskiej, a także wpłyną pozytywnie na zapewnienie bezpieczeństwa. Nowe przepisy realizują dzia",
+  "przekazano_do_sejmu": "2026-11-16",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-19",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-16",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3397"
+ },
+ {
+  "numer": "3398",
+  "tytul": "Rządowy projekt ustawy o zmianie niektórych ustaw w związku z rozwojem rejestrów publicznych prowadzonych z wykorzystaniem systemu rejestrów państwowych",
+  "opis": "projekt dotyczy wprowadzenie podstaw prawnych dla funkcjonowania rozwiązań usprawniających oraz rozwijających funkcjonowanie rejestru PESEL, rejestru stanu cywilnego oraz Rejestru Dokumentów Paszportowych. Projekt przewiduje nowe usługi elektroniczne i uproszczenia w załatwianiu spraw urzędowych m.in. możliwość powrotu po rozwodzie do poprzedniego nazwiska bez wizyty w urzędzie, wymeldowanie w dowolnej gminie, możliwość cofnięcia zastrzeżenia numeru PESEL przez pełnomocnika oraz lepszą wymianę d",
+  "przekazano_do_sejmu": "2026-11-18",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-19",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3398"
+ },
+ {
+  "numer": "3399",
+  "tytul": "Rządowy projekt ustawy o wyrobach zawierających azbest",
+  "opis": "projekt dotyczy wprowadzenia nowych rozwiązań, które zwiększą bezpieczeństwo usuwania i zabezpieczania azbestu, usprawnią ewidencję wyrobów zawierających ten materiał oraz wzmocnią ochronę osób narażonych na jego szkodliwe działanie oraz upraszcza zasady zgłaszania wyrobów zawierających azbest",
+  "przekazano_do_sejmu": "2026-11-20",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-24",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-24",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-24",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3399"
+ },
+ {
+  "numer": "3400",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy o usługach zaufania oraz identyfikacji elektronicznej oraz niektórych innych ustaw",
+  "opis": "projekt dotyczy uruchomienia w Polsce europejskiego portfela tożsamości cyfrowej. Będzie to bezpieczne narzędzie dostępne w telefonie, które pozwoli potwierdzać tożsamość, przechowywać i udostępniać dokumenty oraz korzystać z usług publicznych i prywatnych w Polsce i innych krajach UE. W pierwszym etapie portfel będzie działał jako osobna aplikacja, dostępna również z poziomu mObywatela. Docelowo oba rozwiązania zostaną połączone w jednej aplikacji. Projekt przewiduje również dalszy rozwój mObyw",
+  "przekazano_do_sejmu": "2026-11-20",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-24",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-24",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-24",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3400"
+ },
+ {
+  "numer": "3407",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy o Polskiej Akademii Nauk oraz niektórych innych ustaw",
+  "opis": "projekt dotyczy przeprowadzenia reformy Polskiej Akademii Nauk (PAN), która ma usprawnić jej funkcjonowanie, uprościć strukturę organizacyjną i zwiększyć przejrzystość zarządzania. Zmiany obejmą m.in. zasady członkostwa w Akademii, kompetencje jej organów, funkcjonowanie instytutów naukowych oraz prawa i obowiązki pracowników.",
+  "przekazano_do_sejmu": "2026-11-26",
+  "uchwalona": false,
+  "ostatni_etap": {
+   "etap": "Skierowanie",
+   "data": "2026-11-27",
+   "poziom": 1,
+   "decyzja": null
+  },
+  "etapy": [
+   {
+    "etap": "Projekt wpłynął do Sejmu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   }
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3407"
+ },
+ {
   "numer": "1529",
   "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks wyborczy",
   "opis": "projekt dotyczy zniesienia obowiązującego ograniczenia liczby kadencji, które może sprawować wójt (odpowiednio burmistrz lub prezydent miasta). Dodatkowo wnioskodawcy proponują likwidację zakazu kandydowania przez kandydata na wójta/burmistrza/prezydenta do rady powiatu i do sejmiku województwa.",
@@ -130,9 +1250,9 @@
   "przekazano_do_sejmu": "2026-04-30",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "I czytanie w komisjach",
+   "etap": "Sprawozdanie komisji",
    "data": "2026-11-06",
-   "poziom": 0,
+   "poziom": 1,
    "decyzja": null
   },
   "etapy": [
@@ -158,6 +1278,18 @@
     "etap": "I czytanie w komisjach",
     "data": "2026-11-06",
     "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-06",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-06",
+    "poziom": 1,
     "decyzja": null
    }
   ],
@@ -220,11 +1352,11 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o rejestracji jachtów i innych jednostek pływających o długości do 24 m oraz ustawy o bezpieczeństwie morskim",
   "opis": "projekt dotyczy zwiększenia skuteczności nadzoru krajowej administracji morskiej nad jednostkami uzyskującymi polską przynależność oraz usprawnienie funkcjonowania rejestru jachtów i innych jednostek pływających o długości do 24 m (REJA24)",
   "przekazano_do_sejmu": "2026-07-29",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-22",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -262,6 +1394,48 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-10-22",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -825,6 +1999,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -931,6 +2117,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -946,8 +2144,8 @@
   "przekazano_do_sejmu": "2026-10-08",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
+   "etap": "Skierowanie",
+   "data": "2026-11-18",
    "poziom": 1,
    "decyzja": null
   },
@@ -991,6 +2189,24 @@
    {
     "etap": "Sprawozdanie komisji",
     "data": "2026-11-05",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
     "poziom": 1,
     "decyzja": null
    }
@@ -1128,7 +2344,7 @@
   "tytul": "Międzynarodowa pozycja inwestycyjna Polski w 2025 roku",
   "opis": "",
   "przekazano_do_sejmu": "2026-10-06",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
    "etap": "Skierowanie",
    "data": "2026-10-20",
@@ -1196,10 +2412,10 @@
   "tytul": "Przedstawiony przez Prezydium Sejmu projekt uchwały w sprawie zmiany Regulaminu Sejmu Rzeczypospolitej Polskiej",
   "opis": "",
   "przekazano_do_sejmu": "2026-10-20",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
+   "etap": "Głosowanie",
+   "data": "2026-11-19",
    "poziom": 1,
    "decyzja": null
   },
@@ -1239,6 +2455,24 @@
     "data": "2026-11-05",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3239"
@@ -1248,11 +2482,11 @@
   "tytul": "Poselski projekt ustawy o zmianie ustawy - Prawo ochrony środowiska",
   "opis": "projekt dotyczy stworzenia prawnych podstaw do uwzględniania przez organy ochrony środowiska szczególnego charakteru obiektów sportowych o istotnym znaczeniu dla szkolenia sportowego oraz krajowego i międzynarodowego współzawodnictwa sportowego przy określaniu dopuszczalnych poziomów hałasu oraz warunków ich funkcjonowania",
   "przekazano_do_sejmu": "2026-07-31",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-20",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -1302,6 +2536,30 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-10-20",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -1463,6 +2721,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -1593,6 +2863,30 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -1606,11 +2900,11 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw",
   "opis": "projekt dotyczy: zmniejszenia obciążeń administracyjnych związanych z funkcjonowaniem Krajowego Rejestru Sądowego dzięki automatyzacji i informatyzacji procesów. Stworzenie specjalnych kont i automatyczna aktualizacja danych z rejestru PESEL ograniczy liczbę dokumentów papierowych i czynności kancelaryjnych. Uproszczone zostaną także zasady postępowania dotyczące tzw. \"martwych podmiotów\" oraz składania sprawozdań finansowych. Zmiany usprawnią też pracę sądów rejestrowych. Nowe przepisy realizuj",
   "przekazano_do_sejmu": "2026-08-06",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-22",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -1661,6 +2955,54 @@
     "data": "2026-10-22",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3004"
@@ -1670,11 +3012,11 @@
   "tytul": "Poselski projekt ustawy o zmianie ustawy o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu, ustawy o Centralnym Biurze Antykorupcyjnym, ustawy o Służbie Kontrwywiadu Wojskowego oraz niektórych innych ustaw",
   "opis": "projekt dotyczy wyłączenia obiektów budowlanych usytuowanych na terenach zamkniętych ustalonych decyzją szefów służb specjalnych od obowiązku zamieszczania informacji dotyczących inwestycji na stronach Biuletynu Informacji Publicznej właściwego organu administracji architektoniczno-budowlanej, nie będzie wymagana decyzja o pozwoleniu na rozbiórkę oraz zgłoszenie rozbiórki budynków i budowli zlokalizowanych na terenach zamkniętych ustalonych również decyzją szefów służb specjalnych oraz wyłączeni",
   "przekazano_do_sejmu": "2026-07-30",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-21",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -1724,6 +3066,48 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-10-21",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -1891,6 +3275,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -1957,6 +3353,18 @@
    {
     "etap": "Głosowanie",
     "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
     "poziom": 1,
     "decyzja": null
    },
@@ -2034,6 +3442,18 @@
     "etap": "Głosowanie",
     "data": "2026-11-06",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -2131,6 +3551,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -2207,6 +3639,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -2220,11 +3664,11 @@
   "tytul": "Rządowy projekt ustawy o sprawiedliwym dostępie do danych i ich wykorzystywaniu",
   "opis": "projekt dotyczy wprowadzenia przepisów, które zapewnią stosowanie unijnych zasad dostępu do danych i ich wykorzystywania. Chodzi m.in. o dane w urządzeniach podłączonych do internetu. Prezes Urzędu Komunikacji Elektronicznej będzie odpowiadał za nadzór nad przestrzeganiem tych zasad, rozpatrywanie skarg i certyfikowanie podmiotów rozstrzygających spory. Obowiązki informacyjne wobec Komisji Europejskiej będzie realizował Minister Cyfryzacji",
   "przekazano_do_sejmu": "2026-10-19",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -2263,6 +3707,30 @@
     "data": "2026-11-05",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3266"
@@ -2274,8 +3742,8 @@
   "przekazano_do_sejmu": "2026-10-21",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-10-23",
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-17",
    "poziom": 1,
    "decyzja": null
   },
@@ -2303,6 +3771,24 @@
     "data": "2026-10-23",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3267"
@@ -2315,7 +3801,7 @@
   "uchwalona": false,
   "ostatni_etap": {
    "etap": "Skierowanie",
-   "data": "2026-11-04",
+   "data": "2026-11-19",
    "poziom": 1,
    "decyzja": null
   },
@@ -2335,6 +3821,18 @@
    {
     "etap": "Skierowanie",
     "data": "2026-11-04",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-19",
     "poziom": 1,
     "decyzja": null
    }
@@ -2426,11 +3924,11 @@
   "tytul": "Senacki projekt ustawy o zmianie ustawy o referendum lokalnym",
   "opis": "projekt dotyczy zmian w treści art. 66 ust. 2 ustawy o referendum lokalnym poprzez uwzględnienie właściwych odesłań do obowiązujących przepisów ustawy z dnia 5 stycznia 2011 r. - Kodeks wyborczy regulujących kwestie dotyczące protestu wyborczego przeciwko ważności referendum lokalnego",
   "przekazano_do_sejmu": "2025-12-10",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -2468,6 +3966,30 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-11-05",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -2559,6 +4081,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -2621,14 +4155,14 @@
  },
  {
   "numer": "3281",
-  "tytul": "Rządowy projekt ustawy o zmianie ustawy o refundacji leków, środków spożywczych\nspecjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz\nniektórych innych ustaw",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz niektórych innych ustaw",
   "opis": "",
   "przekazano_do_sejmu": "2026-10-30",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -2667,6 +4201,60 @@
     "data": "2026-11-05",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3281"
@@ -2676,10 +4264,10 @@
   "tytul": "Poselski projekt uchwały w sprawie upamiętnienia Mieczysława Jałowieckiego w 150. rocznicę urodzin",
   "opis": "",
   "przekazano_do_sejmu": "2026-10-26",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-06",
+   "etap": "Głosowanie",
+   "data": "2026-11-19",
    "poziom": 1,
    "decyzja": null
   },
@@ -2717,6 +4305,18 @@
    {
     "etap": "Sprawozdanie komisji",
     "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
     "poziom": 1,
     "decyzja": null
    }
@@ -2828,11 +4428,11 @@
   "tytul": "Poselski projekt ustawy o finansowaniu działań zmierzających do zwiększenia zdolności produkcji półprzewodnikowych układów scalonych na terytorium Rzeczypospolitej Polskiej oraz o zmianie niektórych innych ustaw",
   "opis": "projekt dotyczy zorganizowania i zagwarantowania rządowych pieniędzy na budowę oraz rozwój fabryk produkujących chipy i mikroprocesory w Polsce",
   "przekazano_do_sejmu": "2026-10-22",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-04",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -2859,6 +4459,60 @@
     "data": "2026-11-04",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3295"
@@ -2870,8 +4524,8 @@
   "przekazano_do_sejmu": "2026-10-30",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-04",
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-18",
    "poziom": 1,
    "decyzja": null
   },
@@ -2893,6 +4547,24 @@
     "data": "2026-11-04",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3296"
@@ -2904,9 +4576,9 @@
   "przekazano_do_sejmu": "2026-11-02",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-04",
-   "poziom": 1,
+   "etap": "I czytanie w komisjach",
+   "data": "2026-11-18",
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -2927,6 +4599,12 @@
     "data": "2026-11-04",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3297"
@@ -2939,7 +4617,7 @@
   "uchwalona": false,
   "ostatni_etap": {
    "etap": "Skierowanie",
-   "data": "2026-11-04",
+   "data": "2026-11-18",
    "poziom": 1,
    "decyzja": null
   },
@@ -2959,6 +4637,18 @@
    {
     "etap": "Skierowanie",
     "data": "2026-11-04",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
     "poziom": 1,
     "decyzja": null
    }
@@ -3072,9 +4762,9 @@
   "przekazano_do_sejmu": "2026-10-09",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Opinia organizacji samorządowej",
-   "data": "2026-10-15",
-   "poziom": 0,
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
    "decyzja": null
   },
   "etapy": [
@@ -3088,6 +4778,18 @@
     "etap": "Opinia organizacji samorządowej",
     "data": "2026-10-15",
     "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
     "decyzja": null
    }
   ],
@@ -3168,9 +4870,9 @@
   "przekazano_do_sejmu": "2026-10-14",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Projekt wpłynął do Sejmu",
-   "data": "2026-10-14",
-   "poziom": 0,
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
    "decyzja": null
   },
   "etapy": [
@@ -3178,6 +4880,18 @@
     "etap": "Projekt wpłynął do Sejmu",
     "data": "2026-10-14",
     "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
     "decyzja": null
    }
   ],
@@ -3190,9 +4904,9 @@
   "przekazano_do_sejmu": "2026-09-08",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Opinia organizacji samorządowej",
-   "data": "2026-09-18",
-   "poziom": 0,
+   "etap": "Skierowanie",
+   "data": "2026-11-17",
+   "poziom": 1,
    "decyzja": null
   },
   "etapy": [
@@ -3206,6 +4920,18 @@
     "etap": "Opinia organizacji samorządowej",
     "data": "2026-09-18",
     "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowano do I czytania na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
     "decyzja": null
    }
   ],
@@ -3355,7 +5081,7 @@
   "uchwalona": false,
   "ostatni_etap": {
    "etap": "Skierowanie",
-   "data": "2026-11-04",
+   "data": "2026-11-17",
    "poziom": 1,
    "decyzja": null
   },
@@ -3383,6 +5109,12 @@
     "data": "2026-11-04",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3317"
@@ -3395,7 +5127,7 @@
   "uchwalona": false,
   "ostatni_etap": {
    "etap": "Skierowanie",
-   "data": "2026-11-04",
+   "data": "2026-11-17",
    "poziom": 1,
    "decyzja": null
   },
@@ -3421,6 +5153,12 @@
    {
     "etap": "Skierowanie",
     "data": "2026-11-04",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
     "poziom": 1,
     "decyzja": null
    }
@@ -3454,11 +5192,11 @@
   "tytul": "Poselski projekt ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta",
   "opis": "projekt dotyczy przyznania pacjentom przebywającym w hospicjach stacjonarnych lub w oddziałach medycyny paliatywnej uprawnienia do kontaktu ze zwierzętami domowymi",
   "przekazano_do_sejmu": "2026-05-19",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -3503,6 +5241,48 @@
     "data": "2026-11-05",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2621"
@@ -3514,8 +5294,8 @@
   "przekazano_do_sejmu": "2026-11-04",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-06",
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-18",
    "poziom": 1,
    "decyzja": null
   },
@@ -3535,6 +5315,24 @@
    {
     "etap": "Skierowanie",
     "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
     "poziom": 1,
     "decyzja": null
    }
@@ -3650,8 +5448,8 @@
   "przekazano_do_sejmu": "2026-11-12",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-12",
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-18",
    "poziom": 1,
    "decyzja": null
   },
@@ -3673,6 +5471,24 @@
     "data": "2026-11-12",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3353"
@@ -3684,9 +5500,9 @@
   "przekazano_do_sejmu": "2026-11-09",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-13",
-   "poziom": 1,
+   "etap": "Rozpatrywanie na forum Sejmu",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -3707,6 +5523,12 @@
     "data": "2026-11-13",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3354"
@@ -3716,11 +5538,11 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz niektórych innych ustaw",
   "opis": "projekt dotyczy uproszczenia procedur związanych z przygotowaniem i budową elektrowni jądrowych. Zmiany obejmują m.in. uzyskiwanie decyzji administracyjnych i pozwoleń, zasad prowadzenia postępowań przed Prezesem Państwowej Agencji Atomistyki oraz kwestie związane z korzystaniem z nieruchomości i realizacją inwestycji.",
   "przekazano_do_sejmu": "2026-11-12",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-11-13",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -3740,6 +5562,48 @@
     "etap": "Skierowanie",
     "data": "2026-11-13",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "I czytanie w komisjach",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -3858,6 +5722,30 @@
     "etap": "Skierowanie",
     "data": "2026-11-09",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawkę"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -4061,6 +5949,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -4182,6 +6076,30 @@
     "etap": "Skierowanie",
     "data": "2026-11-09",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto część poprawek"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -4321,6 +6239,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -4429,6 +6353,12 @@
    {
     "etap": "Ustawę przekazano Prezydentowi do podpisu",
     "data": "2026-10-23",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-13",
     "poziom": 0,
     "decyzja": null
    },
@@ -4683,6 +6613,12 @@
    {
     "etap": "Ustawę przekazano Prezydentowi do podpisu",
     "data": "2026-10-23",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-13",
     "poziom": 0,
     "decyzja": null
    },
@@ -5069,6 +7005,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -5178,6 +7120,30 @@
     "etap": "Skierowanie",
     "data": "2026-11-09",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -5503,6 +7469,30 @@
     "decyzja": null
    },
    {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -5581,6 +7571,24 @@
    {
     "etap": "Głosowanie",
     "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
     "poziom": 1,
     "decyzja": null
    },
@@ -5697,6 +7705,30 @@
     "decyzja": null
    },
    {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -5780,11 +7812,11 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy - Prawo upadłościowe, ustawy - Prawo restrukturyzacyjne oraz ustawy o Krajowym Rejestrze Zadłużonych",
   "opis": "projekt dotyczy usprawnienia postępowań dotyczących oddłużania osób fizycznych. Zmiany mają przede wszystkim usprawnić upadłość osób fizycznych, zarówno prowadzących działalność gospodarczą, jak i tzw. upadłość konsumencką. Chodzi w szczególności o etap, w którym osoba zadłużona realizuje plan spłaty wierzycieli, czyli ustalony przez sąd sposób i okres spłacania części swoich długów.",
   "przekazano_do_sejmu": "2026-09-04",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-05",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -5822,6 +7854,48 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-11-05",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -5922,8 +7996,8 @@
   "przekazano_do_sejmu": "2026-09-09",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-10-09",
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-17",
    "poziom": 1,
    "decyzja": null
   },
@@ -5955,6 +8029,18 @@
    {
     "etap": "Skierowanie",
     "data": "2026-10-09",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
     "poziom": 1,
     "decyzja": null
    }
@@ -7261,6 +9347,30 @@
     "decyzja": null
    },
    {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -7657,6 +9767,30 @@
     "decyzja": null
    },
    {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawkę"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -8026,6 +10160,30 @@
     "etap": "Skierowanie",
     "data": "2026-11-09",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -8423,6 +10581,30 @@
     "decyzja": null
    },
    {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -8608,6 +10790,30 @@
     "etap": "Skierowanie",
     "data": "2026-11-09",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -8950,11 +11156,11 @@
   "tytul": "Poselski projekt ustawy o zmianie ustawy o znakach Sił Zbrojnych Rzeczypospolitej Polskiej",
   "opis": "projekt dotyczy rozwiązania problemu polegającego na braku możliwości posiadania sztandaru przez jednostki wojskowe Sił Zbrojnych Rzeczypospolitej Polskiej będące w trakcie formowania i nabywania zdolności bojowych. Jak wskazują Wnioskodawcy, z powodu odległych terminów zakończenia procesu formowania jednostki wojskowe nie mogą wykorzystać sztandaru wojskowego w procesach kształtowania wartości patriotycznych wśród wcielanych do jednostek żołnierzy i propagowania tradycji wojskowych wśród lokaln",
   "przekazano_do_sejmu": "2026-07-20",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-09-17",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -8992,6 +11198,30 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-09-17",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -9056,7 +11286,7 @@
     "etap": "II czytanie na posiedzeniu Sejmu",
     "data": "2026-10-22",
     "poziom": 0,
-    "decyzja": "niezwłocznie przystąpiono do III czytania"
+    "decyzja": "zakończono II czytanie"
    },
    {
     "etap": "III czytanie na posiedzeniu Sejmu",
@@ -9067,6 +11297,18 @@
    {
     "etap": "Głosowanie",
     "data": "2026-11-06",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
     "poziom": 1,
     "decyzja": null
    },
@@ -9601,6 +11843,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -9737,6 +11985,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -9750,11 +12004,11 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o podatku dochodowym od osób prawnych oraz ustawy o portach i przystaniach morskich",
   "opis": "projekt dotyczy dostosowania zasad korzystania ze zwolnienia podatkowego przez podmioty zarządzające portami morskimi do wymogów unijnego prawa pomocy publicznej. Zwolnieniem zostaną objęte m.in. wydatki na: budowę, wymianę i modernizację infrastruktury portowej oraz infrastruktury zapewniającej dostęp do portów od strony morza i lądu, pogłębianie, planowanie tych inwestycji, zadania o charakterze niegospodarczym, m.in. związane z bezpieczeństwem ruchu morskiego, ochroną przeciwpożarową i ochron",
   "przekazano_do_sejmu": "2026-09-23",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-06",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -9805,6 +12059,66 @@
     "data": "2026-11-06",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
+    "decyzja": null
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3138"
@@ -9814,11 +12128,11 @@
   "tytul": "Rządowy projekt ustawy o ratyfikacji Wzmocnionej umowy o partnerstwie i współpracy między Unią Europejską i jej państwami członkowskimi, z jednej strony, a Republiką Kirgiską, z drugiej strony, sporządzonej w Brukseli dnia 25 czerwca 2024 r.",
   "opis": "projekt dotyczy wprowadzenia lepszej ochrony praw własności intelektualnej poprzez ustanowienie 167 oznaczeń geograficznych produktów pochodzących z Unii Europejskiej, które będą chronione w Republice Kirgiskiej bezpośrednio na podstawie Umowy. W przypadku Rzeczypospolitej Polskiej, postanowienia te dotyczą napojów spirytusowych, a w szczególności Wódki ziołowej z Niziny Północnopodlaskiej aromatyzowanej ekstraktem z trawy żubrowej i Polskiej Wódki. Umowa stworzy również ramy prawne do bardziej ",
   "przekazano_do_sejmu": "2026-09-23",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-21",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -9862,6 +12176,30 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-10-21",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -9872,11 +12210,11 @@
   "tytul": "Rządowy projekt ustawy o ratyfikacji Wzmocnionej umowy o partnerstwie i współpracy między Unią Europejską i jej państwami członkowskimi, z jednej strony, a Republiką Uzbekistanu, z drugiej strony, sporządzonej w Brukseli dnia 24 października 2025 r",
   "opis": "",
   "przekazano_do_sejmu": "2026-09-23",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-21",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -9920,6 +12258,30 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-10-21",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -10002,6 +12364,30 @@
     "etap": "Skierowanie",
     "data": "2026-11-09",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto poprawki"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -10723,6 +13109,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -10835,6 +13227,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -10850,8 +13248,8 @@
   "przekazano_do_sejmu": "2026-09-29",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Głosowanie",
-   "data": "2026-10-08",
+   "etap": "Sprawozdanie komisji",
+   "data": "2026-11-18",
    "poziom": 1,
    "decyzja": null
   },
@@ -10889,6 +13287,18 @@
    {
     "etap": "Głosowanie",
     "data": "2026-10-08",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po I czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
     "poziom": 1,
     "decyzja": null
    }
@@ -11060,6 +13470,18 @@
     "etap": "Głosowanie",
     "data": "2026-11-06",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -11375,6 +13797,30 @@
     "decyzja": null
    },
    {
+    "etap": "Praca w komisjach nad stanowiskiem Senatu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Rozpatrywanie na forum Sejmu stanowiska Senatu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "przyjęto część poprawek"
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-20",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -11388,7 +13834,7 @@
   "tytul": "Założenia polityki pieniężnej na rok 2027",
   "opis": "",
   "przekazano_do_sejmu": "2026-09-22",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
    "etap": "Skierowanie",
    "data": "2026-10-01",
@@ -11563,6 +14009,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-27",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -11671,6 +14123,12 @@
    {
     "etap": "Ustawę przekazano Prezydentowi do podpisu",
     "data": "2026-10-28",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-18",
     "poziom": 0,
     "decyzja": null
    },
@@ -11861,6 +14319,18 @@
     "decyzja": null
    },
    {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-27",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -11958,6 +14428,18 @@
     "etap": "Głosowanie",
     "data": "2026-11-06",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Stanowisko Senatu",
+    "data": "2026-11-26",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Ustawę przekazano Prezydentowi do podpisu",
+    "data": "2026-11-27",
+    "poziom": 0,
     "decyzja": null
    },
    {
@@ -12586,10 +15068,10 @@
   "przekazano_do_sejmu": "2026-09-03",
   "uchwalona": false,
   "ostatni_etap": {
-   "etap": "Skierowanie",
-   "data": "2026-10-06",
-   "poziom": 1,
-   "decyzja": null
+   "etap": "I czytanie na posiedzeniu Sejmu",
+   "data": "2026-11-19",
+   "poziom": 0,
+   "decyzja": "niedokończone I czytanie"
   },
   "etapy": [
    {
@@ -12615,6 +15097,12 @@
     "data": "2026-10-06",
     "poziom": 1,
     "decyzja": null
+   },
+   {
+    "etap": "I czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "niedokończone I czytanie"
    }
   ],
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3184"
@@ -12723,6 +15211,12 @@
     "decyzja": null
    },
    {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -12788,11 +15282,11 @@
   "tytul": "Poselski projekt ustawy o zmianie ustawy o pomocy społecznej",
   "opis": "projekt dotyczy wyłączenia małoletnich z kręgu osób obciążanych obowiązkiem zapłaty za pobyt w domu pomocy społecznej za swoich dorosłych zstępnych",
   "przekazano_do_sejmu": "2026-03-26",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-10-07",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -12836,6 +15330,30 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-10-07",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "niezwłocznie przystąpiono do III czytania"
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -13180,11 +15698,11 @@
   "tytul": "Poselski projekt ustawy o zmianie ustawy o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego",
   "opis": "projekt dotyczy doprecyzowania sposobu monitorowania zmian stanu zatrudnienia przez Zarządcę Rozliczeń wskazując zakres informacji, o które może on występować do Zakładu Ubezpieczeń Społecznych tak, aby  z jednej strony ograniczyć do niezbędnego minimum zakres przekazywania informacji, a z drugiej zapewnić jej precyzyjność i jednoznaczność w procesie monitoringu poprzez powiązanie jej z rzeczywistym poziomem wykorzystania środków przez beneficjentów",
   "przekazano_do_sejmu": "2026-09-18",
-  "uchwalona": false,
+  "uchwalona": true,
   "ostatni_etap": {
-   "etap": "Sprawozdanie komisji",
-   "data": "2026-11-06",
-   "poziom": 1,
+   "etap": "Uchwalono",
+   "data": null,
+   "poziom": 0,
    "decyzja": null
   },
   "etapy": [
@@ -13222,6 +15740,48 @@
     "etap": "Sprawozdanie komisji",
     "data": "2026-11-06",
     "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "II czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-17",
+    "poziom": 0,
+    "decyzja": "skierowano ponownie do komisji w celu przedstawienia sprawozdania"
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Praca w komisjach po II czytaniu",
+    "data": "2026-11-18",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Sprawozdanie komisji",
+    "data": "2026-11-18",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "III czytanie na posiedzeniu Sejmu",
+    "data": "2026-11-19",
+    "poziom": 0,
+    "decyzja": "uchwalono"
+   },
+   {
+    "etap": "Głosowanie",
+    "data": "2026-11-19",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
+    "etap": "Uchwalono",
+    "data": null,
+    "poziom": 0,
     "decyzja": null
    }
   ],
@@ -13493,6 +16053,18 @@
     "decyzja": null
    },
    {
+    "etap": "Wniosek Prezydenta (weto)",
+    "data": "2026-11-13",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Skierowanie",
+    "data": "2026-11-17",
+    "poziom": 1,
+    "decyzja": null
+   },
+   {
     "etap": "Uchwalono",
     "data": null,
     "poziom": 0,
@@ -13601,6 +16173,12 @@
    {
     "etap": "Ustawę przekazano Prezydentowi do podpisu",
     "data": "2026-10-23",
+    "poziom": 0,
+    "decyzja": null
+   },
+   {
+    "etap": "Prezydent podpisał ustawę",
+    "data": "2026-11-13",
     "poziom": 0,
     "decyzja": null
    },

@@ -1,16 +1,47 @@
 [
  {
-  "numer": "2654",
-  "tytul": "Opinia Komisji Administracji i Spraw Wewnętrznych w sprawie poselskiego wniosku o wyrażenie wotum nieufności wobec Ministra Spraw Wewnętrznych i Administracji Marcina Kierwińskiego.",
-  "data_dokumentu": "2026-06-10",
-  "data_doreczenia": "2026-06-10",
-  "data_zmiany": "2026-11-06T12:01:07",
+  "numer": "2375-A",
+  "tytul": "Autopoprawka do poselskiego projektu uchwały w sprawie ustanowienia roku 2027 Rokiem Polskich Szant.",
+  "data_dokumentu": "2026-11-19",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:30",
   "proces": [
-   "2632"
+   "2375"
   ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=2654",
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=2375-A",
   "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/2654/2654.pdf"
+   "https://api.sejm.gov.pl/sejm/term10/prints/2375-A/2375-A.pdf"
+  ]
+ },
+ {
+  "numer": "2443",
+  "tytul": "Rządowy projekt ustawy o systemach sztucznej inteligencji.",
+  "data_dokumentu": "2026-04-09",
+  "data_doreczenia": "2026-04-16",
+  "data_zmiany": "2026-12-03T22:43:53",
+  "proces": [
+   "2443"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=2443",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/2443/2443.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/2443/2443-ustawa.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/2443/2443-uzasadnienie.docx"
+  ]
+ },
+ {
+  "numer": "2490-A",
+  "tytul": "Autopoprawka do poselskiego projektu ustawy o zmianie ustawy  o bezpieczeństwie i ratownictwie w górach i na zorganizowanych terenach narciarskich.",
+  "data_dokumentu": "2026-11-12",
+  "data_doreczenia": "2026-12-04",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "2490"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=2490-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/2490-A/2490-A%20-%20autopoprawka.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/2490-A/2490-A.pdf"
   ]
  },
  {
@@ -60,49 +91,18 @@
   ]
  },
  {
-  "numer": "3159",
-  "tytul": "Rządowy projekt ustawy o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej.",
-  "data_dokumentu": "2026-09-30",
-  "data_doreczenia": "2026-10-01",
-  "data_zmiany": "2026-11-05T10:33:02",
+  "numer": "3125",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy o zasadach zarządzania mieniem państwowym.",
+  "data_dokumentu": "2026-07-29",
+  "data_doreczenia": "2026-09-17",
+  "data_zmiany": "2026-12-03T09:54:01",
   "proces": [
-   "3159"
+   "3125"
   ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3159",
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3125",
   "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3159/3159.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3159/3159-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3159/3159-za%C5%82%C4%85cznik%20do%20ustawy.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3159/3159-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3165-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji Rolnictwa i Rozwoju Wsi o poselskim projekcie ustawy o zmianie ustawy o środkach ochrony roślin.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T12:56:07",
-  "proces": [
-   "3040"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3165-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3165-A/3165%20A.pdf"
-  ]
- },
- {
-  "numer": "3220",
-  "tytul": "Sprawozdanie Komisji Gospodarki Morskiej i Żeglugi Śródlądowej o rządowym projekcie ustawy o zmianie ustawy o rejestracji jachtów i innych jednostek pływających o długości do 24 m oraz ustawy o bezpieczeństwie morskim.",
-  "data_dokumentu": "2026-10-22",
-  "data_doreczenia": "2026-10-27",
-  "data_zmiany": "2026-10-27T14:29:27",
-  "proces": [
-   "2995"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3220",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3220/3220.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3220/V6_2027-1.NK.docx"
+   "https://api.sejm.gov.pl/sejm/term10/prints/3125/3125.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3125/3125-ustawa%20i%20uzasadnienie.docx"
   ]
  },
  {
@@ -117,35 +117,6 @@
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3220-A",
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3220-A/3220-A.pdf"
-  ]
- },
- {
-  "numer": "3251-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji Administracji i Spraw Wewnętrznych, Komisji Finansów Publicznych oraz Komisji Gospodarki i Rozwoju o rządowym projekcie ustawy o środkach ograniczających.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T11:23:59",
-  "proces": [
-   "3003"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3251-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3251-A/3251-A.pdf"
-  ]
- },
- {
-  "numer": "3252",
-  "tytul": "Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Sprawiedliwości i Praw Człowieka o rządowym projekcie ustawy o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-10-22",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:25:07",
-  "proces": [
-   "3004"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3252",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3252/3252.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3252/V8_530-10.NK.docx"
   ]
  },
  {
@@ -177,195 +148,17 @@
   ]
  },
  {
-  "numer": "3259",
-  "tytul": "Sprawozdanie Komisji Administracji i Spraw Wewnętrznych oraz Komisji Obrony Narodowej o poselskim projekcie ustawy o Karcie Rodziny Mundurowej.",
-  "data_dokumentu": "2026-10-21",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:24:51",
+  "numer": "3265",
+  "tytul": "Sprawozdanie Komisji Sprawiedliwości i Praw Człowieka o rządowym projekcie ustawy o mediatorach sądowych, instytucjach szkolących w zakresie mediacji i Krajowym Rejestrze Mediatorów.",
+  "data_dokumentu": "2026-12-01",
+  "data_doreczenia": "2026-12-08",
+  "data_zmiany": "2026-12-08T14:41:14",
   "proces": [
-   "1964"
+   "3008"
   ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3259",
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3265",
   "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3259/3259.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3259/V10_2647-0.PK.docx"
-  ]
- },
- {
-  "numer": "3259-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji Administracji i Spraw Wewnętrznych oraz Komisji Obrony Narodowej o poselskim projekcie ustawy o Karcie Rodziny Mundurowej.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T20:43:00",
-  "proces": [
-   "1964"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3259-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3259-A/3259-A.pdf"
-  ]
- },
- {
-  "numer": "3270",
-  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:25:58",
-  "proces": [
-   "3147"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3270",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3270/3270-uchwa%C5%82a.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3270/3270.pdf"
-  ]
- },
- {
-  "numer": "3271",
-  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:26:09",
-  "proces": [
-   "3137"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3271",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3271/3271-uchwa%C5%82a.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3271/3271.pdf"
-  ]
- },
- {
-  "numer": "3272",
-  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:25:25",
-  "proces": [
-   "3148"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3272",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3272/3272-uchwa%C5%82a.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3272/3272.pdf"
-  ]
- },
- {
-  "numer": "3273",
-  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o zdrowiu publicznym.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:25:37",
-  "proces": [
-   "3155"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3273",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3273/3273-uchwa%C5%82a.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3273/3273.pdf"
-  ]
- },
- {
-  "numer": "3274",
-  "tytul": "Uchwała Senatu w sprawie ustawy o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:25:47",
-  "proces": [
-   "3159"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3274",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3274/3274-uchwa%C5%82a.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3274/3274.pdf"
-  ]
- },
- {
-  "numer": "3275",
-  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-28",
-  "data_zmiany": "2026-10-28T14:26:19",
-  "proces": [
-   "3146"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3275",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3275/3275.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3275/3275-uchwa%C5%82a.docx"
-  ]
- },
- {
-  "numer": "3276",
-  "tytul": "Wniosek Rady Ministrów o wyrażenie przez Sejm Rzeczypospolitej Polskiej zgody na przedłużenie czasowego ograniczenia prawa do złożenia wniosku o udzielenie ochrony międzynarodowej na granicy państwowej z Republiką Białorusi.",
-  "data_dokumentu": "2026-10-29",
-  "data_doreczenia": "2026-10-29",
-  "data_zmiany": "2026-10-29T09:54:36",
-  "proces": [
-   "3276"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3276",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3276/3276.pdf"
-  ]
- },
- {
-  "numer": "3277",
-  "tytul": "Sprawozdanie Komisji Samorządu Terytorialnego i Polityki Regionalnej o senackim projekcie ustawy o zmianie ustawy o referendum lokalnym.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T09:08:28",
-  "proces": [
-   "2126"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3277",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3277/3277.pdf"
-  ]
- },
- {
-  "numer": "3278",
-  "tytul": "Rządowy projekt ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia.",
-  "data_dokumentu": "2026-10-28",
-  "data_doreczenia": "2026-10-29",
-  "data_zmiany": "2026-11-05T15:23:28",
-  "proces": [
-   "3278"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3278",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3278/3278.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3278/3278-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3278/3278-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3279",
-  "tytul": "Poselski wniosek o wyrażenie wotum nieufności wobec Ministra Spraw Wewnętrznych i Administracji Marcina Kierwińskiego.",
-  "data_dokumentu": "2026-10-22",
-  "data_doreczenia": "2026-10-29",
-  "data_zmiany": "2026-10-29T15:54:35",
-  "proces": [
-   "3279"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3279",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3279/3279.pdf"
-  ]
- },
- {
-  "numer": "3280",
-  "tytul": "Sprawozdanie Komisji Sprawiedliwości i Praw Człowieka o rządowym projekcie ustawy o zmianie ustawy - Prawo upadłościowe, ustawy - Prawo restrukturyzacyjne oraz ustawy o Krajowym Rejestrze Zadłużonych.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T14:33:50",
-  "proces": [
-   "3085"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3280",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3280/3280.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3280/V5_366-9.NK.docx"
+   "https://api.sejm.gov.pl/sejm/term10/prints/3265/3265.pdf"
   ]
  },
  {
@@ -380,37 +173,6 @@
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3280-A",
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3280-A/3280-A.pdf"
-  ]
- },
- {
-  "numer": "3281",
-  "tytul": "Rządowy projekt ustawy o zmianie ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-10-30",
-  "data_doreczenia": "2026-11-02",
-  "data_zmiany": "2026-11-05T15:23:28",
-  "proces": [
-   "3281"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3281",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3281/3281.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3281/3281-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3281/3281-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3282",
-  "tytul": "Poselski projekt uchwały w sprawie upamiętnienia Mieczysława Jałowieckiego w 150. rocznicę urodzin.",
-  "data_dokumentu": "2026-10-26",
-  "data_doreczenia": "2026-11-02",
-  "data_zmiany": "2026-11-05T15:23:11",
-  "proces": [
-   "3282"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3282",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3282/3282.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3282/3282-uchwa%C5%82a.docx"
   ]
  },
  {
@@ -429,79 +191,6 @@
   ]
  },
  {
-  "numer": "3284",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2027.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T07:57:49",
-  "proces": [
-   "3154"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3284",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3284/3284.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3284/V6_2731-0.PK.docx"
-  ]
- },
- {
-  "numer": "3285",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T08:49:02",
-  "proces": [
-   "3163"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3285",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3285/3285.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3285/V18_2024-3.NK.docx"
-  ]
- },
- {
-  "numer": "3286",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku od towarów i usług oraz ustawy o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-04T17:30:27",
-  "proces": [
-   "3245"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3286",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3286/3286.pdf"
-  ]
- },
- {
-  "numer": "3286-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku od towarów i usług oraz ustawy o zmianie ustawy o podatku od towarów i usług oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T11:25:05",
-  "proces": [
-   "3245"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3286-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3286-A/3286-A.pdf"
-  ]
- },
- {
-  "numer": "3287",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o rachunkowości oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T07:56:19",
-  "proces": [
-   "3261"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3287",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3287/3287.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3287/V7_164-23.NK.docx"
-  ]
- },
- {
   "numer": "3288",
   "tytul": "Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii o rządowym projekcie ustawy o sprawiedliwym dostępie do danych i ich wykorzystywaniu.",
   "data_dokumentu": "2026-11-05",
@@ -517,593 +206,6 @@
   ]
  },
  {
-  "numer": "3289",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o uchwale Senatu w sprawie ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:44:38",
-  "proces": [
-   "3137"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3289",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3289/3289.pdf"
-  ]
- },
- {
-  "numer": "3290",
-  "tytul": "Sprawozdanie Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-04T19:11:47",
-  "proces": [
-   "3264"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3290",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3290/3290.pdf"
-  ]
- },
- {
-  "numer": "3291",
-  "tytul": "Sprawozdanie Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Karta Nauczyciela.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-04T18:51:45",
-  "proces": [
-   "3263"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3291",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3291/3291.pdf"
-  ]
- },
- {
-  "numer": "3291-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Karta Nauczyciela.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T14:14:50",
-  "proces": [
-   "3263"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3291-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3291-A/3291-A.pdf"
-  ]
- },
- {
-  "numer": "3292",
-  "tytul": "Sprawozdanie Komisji Edukacji i Nauki o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-04T19:11:47",
-  "proces": [
-   "3278"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3292",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3292/3292.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3292/90-67.NK.docx"
-  ]
- },
- {
-  "numer": "3292-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji Edukacji i Nauki o rządowym projekcie ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T14:33:35",
-  "proces": [
-   "3278"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3292-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3292-A/3292-A.pdf"
-  ]
- },
- {
-  "numer": "3293",
-  "tytul": "Rządowy projekt ustawy o zmianie ustawy o podatku dochodowym od osób  fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-05T15:23:05",
-  "proces": [
-   "3293"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3293",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3293/3293.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3293/3293-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3293/3293-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3294",
-  "tytul": "Sprawozdanie Komisji Ochrony Środowiska, Zasobów Naturalnych i Leśnictwa o rządowym projekcie ustawy o zmianie ustawy o zużytym sprzęcie elektrycznym i elektronicznym oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T14:03:51",
-  "proces": [
-   "3262"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3294",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3294/3294.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3294/V9_1759-1.NK.docx"
-  ]
- },
- {
-  "numer": "3295",
-  "tytul": "Poselski projekt ustawy o finansowaniu działań zmierzających do zwiększenia zdolności produkcji półprzewodnikowych układów scalonych na terytorium Rzeczypospolitej Polskiej oraz o zmianie niektórych innych ustaw.",
-  "data_dokumentu": "2026-10-22",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-05T15:23:05",
-  "proces": [
-   "3295"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3295",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3295/3295.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3295/3295-ustawa%20i%20uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3296",
-  "tytul": "Rządowy projekt ustawy o zmianie ustawy o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin.",
-  "data_dokumentu": "2026-10-30",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-05T15:22:55",
-  "proces": [
-   "3296"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3296",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3296/3296.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3296/3296-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3296/3296-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3297",
-  "tytul": "Rządowy projekt ustawy o zmianie ustawy o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-02",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-05T15:22:55",
-  "proces": [
-   "3297"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3297",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3297/3297.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3297/3297-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3297/3297-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3298",
-  "tytul": "Rządowy projekt ustawy o zmianie niektórych ustaw w związku z usprawnieniem funkcjonowania rynku kapitałowego.",
-  "data_dokumentu": "2026-11-02",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3298"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3298",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3298/3298-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3298/3298-uzasadnienie.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3298/3298.pdf"
-  ]
- },
- {
-  "numer": "3299",
-  "tytul": "Rządowy projekt ustawy o zmianie ustawy - Kodeks postępowania cywilnego.",
-  "data_dokumentu": "2026-11-04",
-  "data_doreczenia": "2026-11-04",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3299"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3299",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3299/3299.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3299/3299-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3299/3299-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3300",
-  "tytul": "Sprawozdanie Komisji do Spraw Energii, Klimatu i Aktywów Państwowych oraz Komisji Gospodarki i Rozwoju o uchwale Senatu w sprawie ustawy o wsparciu przedsiębiorców sektorów energochłonnych z tytułu ponoszenia kosztów energii elektrycznej.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T12:56:26",
-  "proces": [
-   "3159"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3300",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3300/3300.pdf"
-  ]
- },
- {
-  "numer": "3301",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o uchwale Senatu w sprawie ustawy o zmianie ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:44:49",
-  "proces": [
-   "3148"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3301",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3301/3301.pdf"
-  ]
- },
- {
-  "numer": "3302",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych oraz Komisji Zdrowia o uchwale Senatu w sprawie ustawy o zmianie ustawy o zdrowiu publicznym.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:44:59",
-  "proces": [
-   "3155"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3302",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3302/3302.pdf"
-  ]
- },
- {
-  "numer": "3303",
-  "tytul": "Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T12:03:26",
-  "proces": [
-   "3231"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3303",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3303/3303.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3303/2056-18.NK.docx"
-  ]
- },
- {
-  "numer": "3303-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T14:14:23",
-  "proces": [
-   "3231"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3303-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3303-A/3303-A.pdf"
-  ]
- },
- {
-  "numer": "3304",
-  "tytul": "Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T12:03:44",
-  "proces": [
-   "3232"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3304",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3304/2056-19.NK.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3304/3304.pdf"
-  ]
- },
- {
-  "numer": "3304-A",
-  "tytul": "Dodatkowe sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T14:14:34",
-  "proces": [
-   "3232"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3304-A",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3304-A/3304-A.pdf"
-  ]
- },
- {
-  "numer": "3305",
-  "tytul": "Komisyjny projekt ustawy o zmianie ustawy - Kodeks postępowania administracyjnego.",
-  "data_dokumentu": "2026-10-08",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3305"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3305",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3305/3305.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3305/3305-ustawa%20i%20uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3306",
-  "tytul": "Komisyjny projekt ustawy o zmianie ustawy o referendum ogólnokrajowym.",
-  "data_dokumentu": "2026-10-08",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3306"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3306",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3306/3306.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3306/3306-ustawa%20i%20uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3307",
-  "tytul": "Komisyjny projekt ustawy o zmianie ustawy o spółdzielniach socjalnych.",
-  "data_dokumentu": "2026-10-08",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3307"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3307",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3307/3307.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3307/3307-ustawa%20i%20uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3308",
-  "tytul": "Poselski projekt ustawy o przedłużeniu terminu obowiązywania programów ochrony powietrza.",
-  "data_dokumentu": "2026-10-09",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3308"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3308",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3308/3308.pdf"
-  ]
- },
- {
-  "numer": "3309",
-  "tytul": "Poselski projekt ustawy o zmianie ustawy - Prawo oświatowe.",
-  "data_dokumentu": "2026-09-02",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3309"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3309",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3309/3309.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3309/3309-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3309/3309-uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3310",
-  "tytul": "Poselski projekt ustawy o zmianie ustawy o gospodarce opakowaniami i odpadami opakowaniowymi oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-08-06",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3310"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3310",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3310/3310-ustawa.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3310/3310-uzasadnienie.docx",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3310/3310.pdf"
-  ]
- },
- {
-  "numer": "3311",
-  "tytul": "Poselski projekt ustawy o Instytucie imienia Ignacego Daszyńskiego.",
-  "data_dokumentu": "2026-10-14",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3311"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3311",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3311/3311.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3311/3311-ustawa%20i%20uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3312",
-  "tytul": "Poselski projekt ustawy o zmianie ustawy o samorządzie gminnym.",
-  "data_dokumentu": "2026-09-08",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3312"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3312",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3312/3312.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3312/3312-ustawa%20i%20uzasadnienie.docx"
-  ]
- },
- {
-  "numer": "3313",
-  "tytul": "Poselski projekt uchwały w sprawie upamiętnienia 100. rocznicy urodzin kardynała Franciszka Macharskiego.",
-  "data_dokumentu": "2026-10-27",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:22:54",
-  "proces": [
-   "3313"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3313",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3313/3313.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3313/3313-uchwa%C5%82a.docx"
-  ]
- },
- {
-  "numer": "3314",
-  "tytul": "Sprawozdanie Rady Ministrów z realizacji ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 w 2025 r.",
-  "data_dokumentu": "2026-10-26",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T12:01:05",
-  "proces": [
-   "3314"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3314",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3314/3314.pdf"
-  ]
- },
- {
-  "numer": "3315",
-  "tytul": "Informacja dla Sejmu i Senatu RP o udziale Rzeczypospolitej Polskiej w pracach Unii Europejskiej w okresie styczeń-czerwiec 2026 r. (przewodnictwo Cypru w Radzie Unii Europejskiej).",
-  "data_dokumentu": "2026-10-19",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T12:00:35",
-  "proces": [
-   "3315"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3315",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3315/3315.pdf"
-  ]
- },
- {
-  "numer": "3316",
-  "tytul": "Narodowy Program Chorób Układu Krążenia na lata 2022-2032 - Roczne sprawozdanie z realizacji Programu za 2025 r.",
-  "data_dokumentu": "2026-10-29",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T11:59:56",
-  "proces": [
-   "3316"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3316",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3316/3316.pdf"
-  ]
- },
- {
-  "numer": "3317",
-  "tytul": "Przedstawiony przez grupę senatorów wniosek w sprawie odwołania Moniki Horny-Cieślak ze stanowiska Rzecznika Praw Dziecka.",
-  "data_dokumentu": "2026-09-23",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T15:13:10",
-  "proces": [
-   "3317"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3317",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3317/3317.pdf"
-  ]
- },
- {
-  "numer": "3318",
-  "tytul": "Poselski wniosek o odwołanie Pani Moniki Horny-Cieślak ze stanowiska Rzecznika Praw Dziecka.",
-  "data_dokumentu": "2026-10-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T15:13:55",
-  "proces": [
-   "3318"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3318",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3318/3318.pdf"
-  ]
- },
- {
-  "numer": "3319",
-  "tytul": "Sprawozdanie Komisji Śledczej do zbadania legalności, prawidłowości oraz celowości czynności operacyjno-rozpoznawczych podejmowanych m.in. z wykorzystaniem oprogramowania Pegasus przez członków Rady Ministrów, służby specjalne, Policję, organy kontroli skarbowej oraz celno-skarbowej, organy powołane do ścigania przestępstw i prokuraturę w okresie od dnia 16 listopada 2015 r. do dnia 20 listopada 2023 r.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T17:40:33",
-  "proces": [
-   "3319"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3319",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3319/3319.pdf"
-  ]
- },
- {
-  "numer": "3320",
-  "tytul": "Opinia Komisji Administracji i Spraw Wewnętrznych w sprawie poselskiego wniosku o wyrażenie wotum nieufności wobec Ministra Spraw Wewnętrznych i Administracji Marcina Kierwińskiego.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-06T11:53:53",
-  "proces": [
-   "3279"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3320",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3320/3320.pdf"
-  ]
- },
- {
-  "numer": "3321",
-  "tytul": "Sprawozdanie Komisji Administracji i Spraw Wewnętrznych o uchwale Senatu w sprawie ustawy o zmianie ustawy o Straży Granicznej oraz niektórych innych ustaw.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T10:18:01",
-  "proces": [
-   "3146"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3321",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3321/3321.pdf"
-  ]
- },
- {
-  "numer": "3322",
-  "tytul": "Sprawozdanie Komisji Spraw Zagranicznych o zawiadomieniu Prezesa Rady Ministrów o zamiarze przedłożenia Prezydentowi Rzeczypospolitej Polskiej do ratyfikacji, bez zgody wyrażonej w ustawie Decyzji Rady (UE, Euratom) 2026/1296 z dnia 26 maja 2026 r. w sprawie zmiany Aktu dotyczącego wyborów przedstawicieli do Parlamentu Europejskiego w powszechnych wyborach bezpośrednich, załączonego do decyzji Rady 76/787/EWWiS, EWG, Euratom z dnia 20 września 1976 r.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T17:41:28",
-  "proces": [
-   "3236"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3322",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3322/3322.pdf"
-  ]
- },
- {
-  "numer": "3323",
-  "tytul": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku dochodowym od osób  fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-05",
-  "data_zmiany": "2026-11-05T15:45:10",
-  "proces": [
-   "3293"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3323",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3323/3323.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3323/V1_86-125.NK.docx"
-  ]
- },
- {
-  "numer": "3324",
-  "tytul": "Sprawozdanie Komisji do Spraw Energii, Klimatu i Aktywów Państwowych o poselskim projekcie ustawy o zmianie ustawy o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego.",
-  "data_dokumentu": "2026-11-06",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T14:34:11",
-  "proces": [
-   "3204"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3324",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3324/3324.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3324/V3_2490-1.NK.docx"
-  ]
- },
- {
   "numer": "3324-A",
   "tytul": "Dodatkowe sprawozdanie Komisji do Spraw Energii, Klimatu i Aktywów Państwowych o poselskim projekcie ustawy o zmianie ustawy o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego.",
   "data_dokumentu": "2026-11-18",
@@ -1115,36 +217,6 @@
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3324-A",
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3324-A/3324-A.pdf"
-  ]
- },
- {
-  "numer": "3325",
-  "tytul": "Sprawozdanie Komisji Regulaminowej, Spraw Poselskich i Immunitetowych o przedstawionym przez Prezydium Sejmu projekcie uchwały w sprawie zmiany Regulaminu Sejmu Rzeczypospolitej Polskiej.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T12:59:09",
-  "proces": [
-   "3239"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3325",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3325/3325.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3325/V2_41-135.NK.docx"
-  ]
- },
- {
-  "numer": "3326",
-  "tytul": "Sprawozdanie Komisji Zdrowia o poselskim projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta.",
-  "data_dokumentu": "2026-11-05",
-  "data_doreczenia": "2026-11-06",
-  "data_zmiany": "2026-11-06T10:18:14",
-  "proces": [
-   "2621"
-  ],
-  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3326",
-  "pliki": [
-   "https://api.sejm.gov.pl/sejm/term10/prints/3326/3326.pdf",
-   "https://api.sejm.gov.pl/sejm/term10/prints/3326/V3_1239-9.NK.docx"
   ]
  },
  {
@@ -1520,6 +592,20 @@
   ]
  },
  {
+  "numer": "3348-A",
+  "tytul": "Dodatkowe sprawozdanie Komisji Infrastruktury o rządowym projekcie ustawy o zmianie ustawy - Prawo lotnicze.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T16:31:34",
+  "proces": [
+   "3332"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3348-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3348-A/3348-A.pdf"
+  ]
+ },
+ {
   "numer": "3349",
   "tytul": "Sprawozdanie Komisji Gospodarki Morskiej i Żeglugi Śródlądowej oraz Komisji Infrastruktury o uchwale Senatu w sprawie ustawy o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych.",
   "data_dokumentu": "2026-11-17",
@@ -1888,6 +974,20 @@
   ]
  },
  {
+  "numer": "3373-A",
+  "tytul": "Dodatkowe sprawozdanie Komisji Nadzwyczajnej do spraw zmian w kodyfikacjach o rządowym projekcie ustawy o zmianie ustawy - Kodeks postępowania karnego oraz ustawy - Kodeks karny skarbowy.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T17:37:45",
+  "proces": [
+   "3087"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3373-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3373-A/3373-A.pdf"
+  ]
+ },
+ {
   "numer": "3374",
   "tytul": "Sprawozdanie Komisji Nadzwyczajnej do spraw zmian w kodyfikacjach o poselskim projekcie ustawy o zmianie ustawy - Kodeks wyborczy.",
   "data_dokumentu": "2026-11-17",
@@ -1900,6 +1000,20 @@
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3374/3374.pdf",
    "https://api.sejm.gov.pl/sejm/term10/prints/3374/V2_1440-47.NK.docx"
+  ]
+ },
+ {
+  "numer": "3374-A",
+  "tytul": "Dodatkowe sprawozdanie Komisji Nadzwyczajnej do spraw zmian w kodyfikacjach o poselskim projekcie ustawy o zmianie ustawy - Kodeks wyborczy.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T17:38:37",
+  "proces": [
+   "2704"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3374-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3374-A/3374-A.pdf"
   ]
  },
  {
@@ -1918,6 +1032,20 @@
   ]
  },
  {
+  "numer": "3375-A",
+  "tytul": "Dodatkowe sprawozdanie Komisji Nadzwyczajnej do spraw zmian w kodyfikacjach o poselskim projekcie ustawy o zmianie ustawy - Kodeks wyborczy oraz ustawy o zmianie ustawy - Kodeks wyborczy.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T17:38:24",
+  "proces": [
+   "2705"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3375-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3375-A/3375-A.pdf"
+  ]
+ },
+ {
   "numer": "3376",
   "tytul": "Sprawozdanie Komisji Nadzwyczajnej do spraw zmian w kodyfikacjach o senackim projekcie ustawy o zmianie ustawy - Kodeks wyborczy oraz ustawy o zmianie niektórych ustaw w celu zwiększenia udziału obywateli w procesie wybierania, funkcjonowania i kontrolowania niektórych organów publicznych.",
   "data_dokumentu": "2026-11-18",
@@ -1929,6 +1057,20 @@
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3376",
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3376/3376.pdf"
+  ]
+ },
+ {
+  "numer": "3376-A",
+  "tytul": "Dodatkowe  sprawozdanie Komisji Nadzwyczajnej do spraw zmian w kodyfikacjach o senackim projekcie ustawy o zmianie ustawy - Kodeks wyborczy oraz ustawy o zmianie niektórych ustaw w celu zwiększenia udziału obywateli w procesie wybierania, funkcjonowania i kontrolowania niektórych organów publicznych.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T17:38:00",
+  "proces": [
+   "2080"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3376-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3376-A/3376-A.pdf"
   ]
  },
  {
@@ -1958,6 +1100,20 @@
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3378/3378.pdf",
    "https://api.sejm.gov.pl/sejm/term10/prints/3378/V4_1826-9.NK.docx"
+  ]
+ },
+ {
+  "numer": "3378-A",
+  "tytul": "Dodatkowe sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Polityki Społecznej i Rodziny o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T16:31:16",
+  "proces": [
+   "3267"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3378-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3378-A/3378-A.pdf"
   ]
  },
  {
@@ -2091,6 +1247,20 @@
   ]
  },
  {
+  "numer": "3387-A",
+  "tytul": "Dodatkowe sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy budżetowej na rok 2027.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T15:49:10",
+  "proces": [
+   "3150"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3387-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3387-A/3387-A.pdf"
+  ]
+ },
+ {
   "numer": "3388",
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz niektórych innych ustaw.",
   "data_dokumentu": "2026-11-17",
@@ -2146,6 +1316,34 @@
   "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3391",
   "pliki": [
    "https://api.sejm.gov.pl/sejm/term10/prints/3391/3391.pdf"
+  ]
+ },
+ {
+  "numer": "3392",
+  "tytul": "Sprawozdanie Komisji Zdrowia o Informacji o zrealizowanych lub podjętych zadaniach z zakresu ochrony zdrowia psychicznego w 2023 r. i 2024  r. w ramach Narodowego Programu Ochrony Zdrowia Psychicznego na lata 2023-2030.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-07",
+  "data_zmiany": "2026-12-07T09:16:46",
+  "proces": [
+   "2557"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3392",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3392/3392.pdf"
+  ]
+ },
+ {
+  "numer": "3393",
+  "tytul": "Sprawozdanie Komisji Gospodarki Morskiej i Żeglugi Śródlądowej o Informacji o gospodarowaniu wodami w Polsce w latach 2024-2025.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T11:54:42",
+  "proces": [
+   "3041"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3393",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3393/3393.pdf"
   ]
  },
  {
@@ -2228,7 +1426,7 @@
   "tytul": "Rządowy projekt ustawy o wyrobach zawierających azbest.",
   "data_dokumentu": "2026-11-20",
   "data_doreczenia": "2026-11-24",
-  "data_zmiany": "2026-11-27T09:46:18",
+  "data_zmiany": "2026-12-02T12:37:30",
   "proces": [
    "3399"
   ],
@@ -2245,7 +1443,7 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o usługach zaufania oraz identyfikacji elektronicznej oraz niektórych innych ustaw.",
   "data_dokumentu": "2026-11-20",
   "data_doreczenia": "2026-11-24",
-  "data_zmiany": "2026-11-24T11:00:21",
+  "data_zmiany": "2026-12-02T12:37:30",
   "proces": [
    "3400"
   ],
@@ -2351,7 +1549,7 @@
   "tytul": "Rządowy projekt ustawy o zmianie ustawy o Polskiej Akademii Nauk oraz niektórych innych ustaw.",
   "data_dokumentu": "2026-11-26",
   "data_doreczenia": "2026-11-27",
-  "data_zmiany": "2026-11-27T13:15:25",
+  "data_zmiany": "2026-12-02T12:37:30",
   "proces": [
    "3407"
   ],
@@ -2360,6 +1558,739 @@
    "https://api.sejm.gov.pl/sejm/term10/prints/3407/3407.pdf",
    "https://api.sejm.gov.pl/sejm/term10/prints/3407/3407-ustawa.docx",
    "https://api.sejm.gov.pl/sejm/term10/prints/3407/3407-uzasadnienie.docx"
+  ]
+ },
+ {
+  "numer": "3408",
+  "tytul": "Sprawozdanie Komisji Regulaminowej, Spraw Poselskich i Immunitetowych o przedstawionym przez Prezydium Sejmu projekcie uchwały w sprawie zmiany Regulaminu Sejmu Rzeczypospolitej Polskiej.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T13:08:05",
+  "proces": [
+   "3356"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3408",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3408/3408.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3408/41-136.NK.docx"
+  ]
+ },
+ {
+  "numer": "3409",
+  "tytul": "Poselski wniosek o wyrażenie wotum nieufności wobec Ministra Rolnictwa i Rozwoju Wsi Stefana Krajewskiego.",
+  "data_dokumentu": "2026-11-26",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T13:29:17",
+  "proces": [
+   "3409"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3409",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3409/3409.pdf"
+  ]
+ },
+ {
+  "numer": "3410",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy o grobach weteranów walk o wolność i niepodległość Polski.",
+  "data_dokumentu": "2026-10-30",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:30",
+  "proces": [
+   "3410"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3410",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3410/3410-ustawa%20i%20uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3410/3410.pdf"
+  ]
+ },
+ {
+  "numer": "3411",
+  "tytul": "Poselski projekt ustawy o Komisji Zaufania Publicznego do spraw zbadania funkcjonowania, organizacji, zarządzania i nadzoru nad publicznymi szpitalami oraz innymi publicznymi podmiotami leczniczymi na terenie miasta stołecznego Warszawy.",
+  "data_dokumentu": "2026-07-01",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:31",
+  "proces": [
+   "3411"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3411",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3411/3411-ustawa%20i%20uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3411/3411.pdf"
+  ]
+ },
+ {
+  "numer": "3412",
+  "tytul": "Poselski projekt ustawy o Komisji do spraw zbadania funkcjonowania, organizacji, zarządzania podmiotów i platform świadczących usługi w zakresie kryptoaktywów oraz działań i zaniechań organów i instytucji publicznych wobec tych podmiotów i platform.",
+  "data_dokumentu": "2026-09-01",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:31",
+  "proces": [
+   "3412"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3412",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3412/3412-ustawa%20i%20uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3412/3412.pdf"
+  ]
+ },
+ {
+  "numer": "3413",
+  "tytul": "Poselski projekt ustawy zmieniającej ustawę o zmianie ustawy o ochronie zabytków i opiece nad zabytkami.",
+  "data_dokumentu": "2026-11-06",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:31",
+  "proces": [
+   "3413"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3413",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3413/3413-ustawa%20i%20uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3413/3413.pdf"
+  ]
+ },
+ {
+  "numer": "3414",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks wykroczeń oraz ustawy - Prawo o zgromadzeniach.",
+  "data_dokumentu": "2026-11-06",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:31",
+  "proces": [
+   "3414"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3414",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3414/3414-ustawa.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3414/3414-uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3414/3414.pdf"
+  ]
+ },
+ {
+  "numer": "3415",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy - Kodeks postępowania cywilnego i niektórych innych ustaw.",
+  "data_dokumentu": "2026-08-06",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:31",
+  "proces": [
+   "3415"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3415",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3415/3415-ustawa.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3415/3415-uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3415/3415.pdf"
+  ]
+ },
+ {
+  "numer": "3416",
+  "tytul": "Poselski projekt ustawy o zmianie ustawy o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych oraz ustawy - Kodeks karny.",
+  "data_dokumentu": "2026-11-10",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:54",
+  "proces": [
+   "3416"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3416",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3416/3416-ustawa%20i%20uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3416/3416.pdf"
+  ]
+ },
+ {
+  "numer": "3417",
+  "tytul": "Program regulacyjny na lata 2026-2028.",
+  "data_dokumentu": "2026-11-20",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:47:04",
+  "proces": [
+   "3417"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3417",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3417/3417.pdf"
+  ]
+ },
+ {
+  "numer": "3418",
+  "tytul": "Wniosek Prezydenta RP o ponowne rozpatrzenie ustawy z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
+  "data_dokumentu": "2026-11-22",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:41:00",
+  "proces": [
+   "3293"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3418",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3418/3418.pdf"
+  ]
+ },
+ {
+  "numer": "3419",
+  "tytul": "Wniosek Prezydenta RP o ponowne rozpatrzenie ustawy z dnia 22 października 2026 r. o zmianie ustawy o zdrowiu publicznym.",
+  "data_dokumentu": "2026-11-22",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:41:43",
+  "proces": [
+   "3155"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3419",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3419/3419.pdf"
+  ]
+ },
+ {
+  "numer": "3420",
+  "tytul": "Wniosek Prezydenta RP o ponowne rozpatrzenie ustawy z dnia 20 października 2026 r. o zmianie ustawy - Kodeks karny.",
+  "data_dokumentu": "2026-11-30",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:43:10",
+  "proces": [
+   "611"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3420",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3420/3420.pdf"
+  ]
+ },
+ {
+  "numer": "3421",
+  "tytul": "Wniosek Prezydenta RP o ponowne rozpatrzenie ustawy z dnia 20 października 2026 r. o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.",
+  "data_dokumentu": "2026-11-30",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:44:35",
+  "proces": [
+   "223"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3421",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3421/3421.pdf"
+  ]
+ },
+ {
+  "numer": "3422",
+  "tytul": "Wniosek Prezydenta RP o ponowne rozpatrzenie ustawy z dnia 22 października 2026 r. o przywróceniu prawa do niezależnego i bezstronnego sądu ustanowionego na podstawie prawa przez uregulowanie skutków uchwał Krajowej Rady Sądownictwa podjętych w latach 2018-2026.",
+  "data_dokumentu": "2026-11-30",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:45:06",
+  "proces": [
+   "2107"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3422",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3422/3422.pdf"
+  ]
+ },
+ {
+  "numer": "3423",
+  "tytul": "Wniosek Prezydenta RP o ponowne rozpatrzenie ustawy z dnia 22 października 2026 r. o zmianie ustawy o podatku od towarów i usług.",
+  "data_dokumentu": "2026-11-18",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-01T17:45:58",
+  "proces": [
+   "3135"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3423",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3423/3423.pdf"
+  ]
+ },
+ {
+  "numer": "3424",
+  "tytul": "Poselski projekt uchwały  w sprawie sprzeciwu wobec projektowanych Wieloletnich Ram Finansowych Unii Europejskiej na lata 2028-2034 oraz ochrony suwerenności Rzeczpospolitej Polskiej.",
+  "data_dokumentu": "2026-11-27",
+  "data_doreczenia": "2026-12-01",
+  "data_zmiany": "2026-12-02T12:37:31",
+  "proces": [
+   "3424"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3424",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3424/3424.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3424/3424-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3425",
+  "tytul": "Sprawozdanie Komisji do Spraw Energii, Klimatu i Aktywów Państwowych o rządowym projekcie ustawy o zmianie ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-01",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T08:49:04",
+  "proces": [
+   "3388"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3425",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3425/3425.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3425/V5_1181-9.NK.docx"
+  ]
+ },
+ {
+  "numer": "3426",
+  "tytul": "Sprawozdanie Komisji do Spraw Energii, Klimatu i Aktywów Państwowych o rządowym projekcie ustawy o szczególnej ochronie niektórych odbiorców paliw gazowych w 2027 r. w związku z sytuacją na rynku gazu oraz o zmianie niektórych ustaw.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T16:20:08",
+  "proces": [
+   "3385"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3426",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3426/3426.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3426/V9_2743-0.PK.docx"
+  ]
+ },
+ {
+  "numer": "3428",
+  "tytul": "Sprawozdanie Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy o Polskiej Akademii Nauk oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-01",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T13:08:48",
+  "proces": [
+   "3407"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3428",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3428/3428.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3428/302-2.NK.docx"
+  ]
+ },
+ {
+  "numer": "3429",
+  "tytul": "Sprawozdanie Komisji Polityki Społecznej i Rodziny o poselskim projekcie ustawy o zmianie ustawy o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T16:39:46",
+  "proces": [
+   "1889"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3429",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3429/3429.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3429/1681-7.NK.docx"
+  ]
+ },
+ {
+  "numer": "3430",
+  "tytul": "Sprawozdanie Komisji Administracji i Spraw Wewnętrznych, Komisji Finansów Publicznych oraz Komisji Gospodarki i Rozwoju o uchwale Senatu w sprawie ustawy o środkach ograniczających.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T11:19:39",
+  "proces": [
+   "3003"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3430",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3430/3430.pdf"
+  ]
+ },
+ {
+  "numer": "3431",
+  "tytul": "Przedstawiony przez Prezydium Sejmu wniosek w sprawie zmian w składach osobowych komisji sejmowych.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T18:05:38",
+  "proces": [
+   "3431"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3431",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3431/3431.pdf"
+  ]
+ },
+ {
+  "numer": "3433",
+  "tytul": "Sprawozdanie Komisji Kultury, Dziedzictwa Narodowego i Środków Przekazu oraz Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii o uchwale Senatu w sprawie ustawy o zmianie ustawy o narodowym zasobie archiwalnym i archiwach.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T14:55:29",
+  "proces": [
+   "3000"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3433",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3433/3433.pdf"
+  ]
+ },
+ {
+  "numer": "3434",
+  "tytul": "Sprawozdanie Komisji Finansów Publicznych o uchwale Senatu w sprawie ustawy o zmianie ustawy o rachunkowości oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T11:50:19",
+  "proces": [
+   "3261"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3434",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3434/3434.pdf"
+  ]
+ },
+ {
+  "numer": "3435",
+  "tytul": "Sprawozdanie Komisji Finansów Publicznych o uchwale Senatu w sprawie ustawy o zmianie ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T15:18:48",
+  "proces": [
+   "3163"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3435",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3435/3435.pdf"
+  ]
+ },
+ {
+  "numer": "3436",
+  "tytul": "Sprawozdanie Komisji Spraw Zagranicznych o rządowym projekcie ustawy o ratyfikacji Konwencji w sprawie utworzenia Międzynarodowej Komisji do spraw Roszczeń dla Ukrainy, sporządzonej w Hadze dnia 16 grudnia 2025 r.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T18:28:35",
+  "proces": [
+   "2599"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3436",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3436/3436.pdf"
+  ]
+ },
+ {
+  "numer": "3437",
+  "tytul": "Sprawozdanie Komisji Zdrowia o uchwale Senatu w sprawie ustawy o zmianie ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-02T15:33:19",
+  "proces": [
+   "3281"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3437",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3437/3437.pdf"
+  ]
+ },
+ {
+  "numer": "3438",
+  "tytul": "Poselski projekt uchwały w sprawie uczczenia Ludomira Benedyktowicza w 100. rocznicę śmierci.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-02",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "3438"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3438",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3438/3438.pdf"
+  ]
+ },
+ {
+  "numer": "3439",
+  "tytul": "Sprawozdanie Komisji Ochrony Środowiska, Zasobów Naturalnych i Leśnictwa o poselskim projekcie ustawy o przedłużeniu terminu obowiązywania programów ochrony powietrza.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T15:05:35",
+  "proces": [
+   "3308"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3439",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3439/3439.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3439/V4_2739-0.PK.docx"
+  ]
+ },
+ {
+  "numer": "3440",
+  "tytul": "Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T12:25:05",
+  "proces": [
+   "2697"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3440",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3440/3440.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3440/V13_2702-0.PK.docx"
+  ]
+ },
+ {
+  "numer": "3441",
+  "tytul": "Sprawozdanie Komisji Obrony Narodowej o uchwale Senatu w sprawie ustawy o zmianie ustawy o Żandarmerii Wojskowej i wojskowych organach porządkowych oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T16:46:59",
+  "proces": [
+   "2869"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3441",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3441/3441.pdf"
+  ]
+ },
+ {
+  "numer": "3442",
+  "tytul": "Sprawozdanie Komisji Kultury, Dziedzictwa Narodowego i Środków Przekazu o poselskim projekcie ustawy zmieniającej ustawę o zmianie ustawy o ochronie zabytków i opiece nad zabytkami.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-03T17:39:03",
+  "proces": [
+   "3413"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3442",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3442/3442.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3442/V5_253-14.NK.docx"
+  ]
+ },
+ {
+  "numer": "3443",
+  "tytul": "Opinia Komisji Rolnictwa i Rozwoju Wsi w sprawie poselskiego wniosku o wyrażenie wotum nieufności wobec Ministra Rolnictwa i Rozwoju Wsi Stefana Krajewskiego.",
+  "data_dokumentu": "2026-12-03",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-07T08:57:47",
+  "proces": [
+   "3409"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3443",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3443/3443.pdf"
+  ]
+ },
+ {
+  "numer": "3444",
+  "tytul": "Rządowy projekt ustawy o ochronie rynku i konkurencyjnej gospodarki przed produktami i towarami powodującymi wylesianie oraz degradację lasów.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-03",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "3444"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3444",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3444/3444.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3444/3444-uzasadnienie.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3444/3444-ustawa.docx"
+  ]
+ },
+ {
+  "numer": "3445",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy o infrastrukturze informacji przestrzennej.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-04",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "3445"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3445",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3445/3445.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3445/3445-ustawa.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3445/3445-uzasadnienie.docx"
+  ]
+ },
+ {
+  "numer": "3446",
+  "tytul": "Rządowy projekt ustawy o zmianie ustawy - Kodeks postępowania karnego, ustawy o cudzoziemcach oraz ustawy o dokumentach paszportowych.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-04",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "3446"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3446",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3446/3446.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3446/3446-ustawa.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3446/3446-uzasadnienie.docx"
+  ]
+ },
+ {
+  "numer": "3447",
+  "tytul": "Poselski projekt uchwały w czterdziestą piątą rocznicę wprowadzenia w Polsce stanu wojennego.",
+  "data_dokumentu": "2026-12-02",
+  "data_doreczenia": "2026-12-04",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "3447"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3447",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3447/3447.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3447/3447-uchwa%C5%82a%20i%20uzasadnienie.docx"
+  ]
+ },
+ {
+  "numer": "3448",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o pomocy społecznej.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:37:10",
+  "proces": [
+   "2415"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3448",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3448/3448.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3448/3448-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3449",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o rejestracji jachtów i innych jednostek pływających o długości do 24 m oraz ustawy o bezpieczeństwie morskim.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:36:52",
+  "proces": [
+   "2995"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3449",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3449/3449.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3449/3449-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3450",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:37:45",
+  "proces": [
+   "3004"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3450",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3450/3450.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3450/3450-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3451",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy - Prawo upadłościowe, ustawy - Prawo restrukturyzacyjne oraz ustawy o Krajowym Rejestrze Zadłużonych.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:38:02",
+  "proces": [
+   "3085"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3451",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3451/3451-uchwa%C5%82a.docx",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3451/3451.pdf"
+  ]
+ },
+ {
+  "numer": "3452",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:38:13",
+  "proces": [
+   "2621"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3452",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3452/3452.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3452/3452-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3453",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:38:28",
+  "proces": [
+   "3035"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3453",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3453/3453.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3453/3453-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3454",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz niektórych innych ustaw.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:38:52",
+  "proces": [
+   "3355"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3454",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3454/3454.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3454/3454-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3455",
+  "tytul": "Uchwała Senatu w sprawie ustawy o zmianie ustawy o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego.",
+  "data_dokumentu": "2026-12-09",
+  "data_doreczenia": "2026-12-09",
+  "data_zmiany": "2026-12-09T15:37:23",
+  "proces": [
+   "3204"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3455",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3455/3455.pdf",
+   "https://api.sejm.gov.pl/sejm/term10/prints/3455/3455-uchwa%C5%82a.docx"
+  ]
+ },
+ {
+  "numer": "3456",
+  "tytul": "Kandydat na przedstawiciela Sejmu w Krajowej Radzie do spraw Usług Cyfrowych - Pan Artur Gierada.",
+  "data_dokumentu": "2026-12-10",
+  "data_doreczenia": "2026-12-11",
+  "data_zmiany": "2026-12-11T11:26:32",
+  "proces": [
+   "3456"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3456",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3456/3456.pdf"
+  ]
+ },
+ {
+  "numer": "3457",
+  "tytul": "Kandydat na przedstawiciela Sejmu w Krajowej Radzie do spraw Usług Cyfrowych - Pan Remigiusz Kopoczek.",
+  "data_dokumentu": "2026-12-10",
+  "data_doreczenia": "2026-12-11",
+  "data_zmiany": "2026-12-11T11:27:03",
+  "proces": [
+   "3457"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3457",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3457/3457.pdf"
+  ]
+ },
+ {
+  "numer": "3458",
+  "tytul": "Kandydat na przedstawiciela Sejmu w Krajowej Radzie do spraw Usług Cyfrowych - Pan Paweł Lewandowski.",
+  "data_dokumentu": "2026-12-10",
+  "data_doreczenia": "2026-12-11",
+  "data_zmiany": "2026-12-11T13:48:31",
+  "proces": [
+   "3458"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3458",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/3458/3458.pdf"
+  ]
+ },
+ {
+  "numer": "827-A",
+  "tytul": "Autopoprawka do projektu ustawy o zmianie ustawy - Prawo energetyczne.",
+  "data_dokumentu": "2026-11-04",
+  "data_doreczenia": "2026-12-04",
+  "data_zmiany": "2026-12-04T15:23:28",
+  "proces": [
+   "827"
+  ],
+  "link": "https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=827-A",
+  "pliki": [
+   "https://api.sejm.gov.pl/sejm/term10/prints/827-A/827-A.pdf"
   ]
  }
 ]
